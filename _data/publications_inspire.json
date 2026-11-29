@@ -3,8 +3,6 @@
     "hits": [
       {
         "created": "2026-11-25T08:40:06.843950+00:00",
-        "id": "3233413",
-        "updated": "2026-11-26T07:13:12.992300+00:00",
         "metadata": {
           "authors": [
             {
@@ -1372,6 +1370,8 @@
             }
           ]
         },
+        "updated": "2026-11-26T07:13:12.992300+00:00",
+        "id": "3233413",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/3233413?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/3233413?format=latex-eu",
@@ -1384,8 +1384,6 @@
       },
       {
         "created": "2026-09-09T04:15:45.619203+00:00",
-        "id": "3201031",
-        "updated": "2026-10-09T13:22:51.728492+00:00",
         "metadata": {
           "authors": [
             {
@@ -7213,6 +7211,8 @@
             }
           ]
         },
+        "updated": "2026-10-09T13:22:51.728492+00:00",
+        "id": "3201031",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/3201031?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/3201031?format=latex-eu",
@@ -7225,8 +7225,6 @@
       },
       {
         "created": "2026-09-09T04:09:23.853777+00:00",
-        "id": "3200756",
-        "updated": "2026-09-10T05:17:19.868190+00:00",
         "metadata": {
           "authors": [
             {
@@ -11637,6 +11635,8 @@
             }
           ]
         },
+        "updated": "2026-09-10T05:17:19.868190+00:00",
+        "id": "3200756",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/3200756?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/3200756?format=latex-eu",
@@ -11649,8 +11649,6 @@
       },
       {
         "created": "2026-09-02T05:28:48.897025+00:00",
-        "id": "3198665",
-        "updated": "2026-09-03T04:12:18.018196+00:00",
         "metadata": {
           "authors": [
             {
@@ -15014,6 +15012,8 @@
             }
           ]
         },
+        "updated": "2026-09-03T04:12:18.018196+00:00",
+        "id": "3198665",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/3198665?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/3198665?format=latex-eu",
@@ -15026,8 +15026,6 @@
       },
       {
         "created": "2026-03-09T04:08:05.975961+00:00",
-        "id": "3127292",
-        "updated": "2026-05-26T18:43:52.976089+00:00",
         "metadata": {
           "authors": [
             {
@@ -16722,6 +16720,8 @@
             }
           ]
         },
+        "updated": "2026-05-26T18:43:52.976089+00:00",
+        "id": "3127292",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/3127292?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/3127292?format=latex-eu",
@@ -16734,8 +16734,6 @@
       },
       {
         "created": "2026-03-03T04:20:43.343896+00:00",
-        "id": "3124678",
-        "updated": "2026-05-26T18:43:53.050845+00:00",
         "metadata": {
           "authors": [
             {
@@ -21841,6 +21839,8 @@
             }
           ]
         },
+        "updated": "2026-05-26T18:43:53.050845+00:00",
+        "id": "3124678",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/3124678?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/3124678?format=latex-eu",
@@ -21853,8 +21853,6 @@
       },
       {
         "created": "2025-10-06T04:04:29.621113+00:00",
-        "id": "3062826",
-        "updated": "2026-05-26T18:43:55.821012+00:00",
         "metadata": {
           "authors": [
             {
@@ -22007,6 +22005,18 @@
               "recid": 1060297
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "03",
+              "artid": "016",
+              "year": 2026,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1212538"
+              },
+              "page_start": "016",
+              "journal_title": "JCAP"
+            }
+          ],
           "citation_count": 4,
           "citation_count_without_self_citations": 3,
           "report_numbers": [
@@ -22021,18 +22031,6 @@
             {
               "source": "arXiv",
               "value": "KEK-QUP-2025-0019"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "03",
-              "artid": "016",
-              "year": 2026,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1212538"
-              },
-              "page_start": "016",
-              "journal_title": "JCAP"
             }
           ],
           "citeable": true,
@@ -26717,6 +26715,8 @@
           ],
           "curated": false
         },
+        "updated": "2026-05-26T18:43:55.821012+00:00",
+        "id": "3062826",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/3062826?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/3062826?format=latex-eu",
@@ -26729,8 +26729,6 @@
       },
       {
         "created": "2025-10-01T04:22:25.492673+00:00",
-        "id": "2983577",
-        "updated": "2026-05-26T18:43:53.972519+00:00",
         "metadata": {
           "authors": [
             {
@@ -27022,7 +27020,20 @@
               "recid": 2638245
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "03",
+              "artid": "127",
+              "year": 2026,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1213103"
+              },
+              "page_start": "127",
+              "journal_title": "JHEP"
+            }
+          ],
           "citation_count": 7,
+          "citation_count_without_self_citations": 3,
           "documents": [
             {
               "filename": "document",
@@ -27032,7 +27043,6 @@
               "url": "https://inspirehep.net/files/6bf42bf3fe8c545ad1efa6ed7ee404c7"
             }
           ],
-          "citation_count_without_self_citations": 3,
           "report_numbers": [
             {
               "source": "arXiv",
@@ -27049,18 +27059,6 @@
             {
               "source": "ROR",
               "value": "IPMU25-0048"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "03",
-              "artid": "127",
-              "year": 2026,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1213103"
-              },
-              "page_start": "127",
-              "journal_title": "JHEP"
             }
           ],
           "citeable": true,
@@ -29305,6 +29303,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-05-26T18:43:53.972519+00:00",
+        "id": "2983577",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2983577?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2983577?format=latex-eu",
@@ -29317,8 +29317,6 @@
       },
       {
         "created": "2025-09-30T04:19:38.417295+00:00",
-        "id": "2974385",
-        "updated": "2026-05-26T18:43:54.166595+00:00",
         "metadata": {
           "authors": [
             {
@@ -29498,18 +29496,6 @@
               "recid": 2638245
             }
           ],
-          "citation_count": 8,
-          "citation_count_without_self_citations": 5,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2764"
-            },
-            {
-              "source": "arXiv",
-              "value": "IPMU25-0047"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "113",
@@ -29523,6 +29509,18 @@
               "page_start": "8",
               "journal_issue": "8",
               "journal_title": "Phys.Rev.D"
+            }
+          ],
+          "citation_count": 8,
+          "citation_count_without_self_citations": 5,
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2764"
+            },
+            {
+              "source": "arXiv",
+              "value": "IPMU25-0047"
             }
           ],
           "citeable": true,
@@ -33835,6 +33833,8 @@
           ],
           "curated": false
         },
+        "updated": "2026-05-26T18:43:54.166595+00:00",
+        "id": "2974385",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2974385?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2974385?format=latex-eu",
@@ -33847,8 +33847,6 @@
       },
       {
         "created": "2025-07-17T04:14:04.659012+00:00",
-        "id": "2947415",
-        "updated": "2026-01-13T11:50:17.560528+00:00",
         "metadata": {
           "authors": [
             {
@@ -34008,8 +34006,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 6,
-          "citation_count_without_self_citations": 5,
           "publication_info": [
             {
               "journal_volume": "01",
@@ -34022,6 +34018,8 @@
               "journal_title": "JCAP"
             }
           ],
+          "citation_count": 6,
+          "citation_count_without_self_citations": 5,
           "citeable": true,
           "$schema": "https://inspirehep.net/schemas/records/hep.json",
           "keywords": [
@@ -39807,6 +39805,8 @@
           ],
           "curated": false
         },
+        "updated": "2026-01-13T11:50:17.560528+00:00",
+        "id": "2947415",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2947415?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2947415?format=latex-eu",
@@ -39819,8 +39819,6 @@
       },
       {
         "created": "2025-07-03T04:17:05.126300+00:00",
-        "id": "2941337",
-        "updated": "2026-01-09T08:45:45.160497+00:00",
         "metadata": {
           "authors": [
             {
@@ -40017,27 +40015,6 @@
               "recid": 2638245
             }
           ],
-          "citation_count": 15,
-          "documents": [
-            {
-              "filename": "document",
-              "fulltext": true,
-              "source": "Springer",
-              "key": "f85bec737aee8e9c7364675d597b7a28",
-              "url": "https://inspirehep.net/files/f85bec737aee8e9c7364675d597b7a28"
-            }
-          ],
-          "citation_count_without_self_citations": 11,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2737"
-            },
-            {
-              "source": "arXiv",
-              "value": "IPMU25-0035"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "01",
@@ -40048,6 +40025,27 @@
               },
               "page_start": "040",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 15,
+          "citation_count_without_self_citations": 11,
+          "documents": [
+            {
+              "filename": "document",
+              "fulltext": true,
+              "source": "Springer",
+              "key": "f85bec737aee8e9c7364675d597b7a28",
+              "url": "https://inspirehep.net/files/f85bec737aee8e9c7364675d597b7a28"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2737"
+            },
+            {
+              "source": "arXiv",
+              "value": "IPMU25-0035"
             }
           ],
           "citeable": true,
@@ -50215,6 +50213,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-01-09T08:45:45.160497+00:00",
+        "id": "2941337",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2941337?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2941337?format=latex-eu",
@@ -50227,8 +50227,6 @@
       },
       {
         "created": "2025-06-23T04:09:46.656731+00:00",
-        "id": "2937211",
-        "updated": "2026-02-09T07:35:25.099595+00:00",
         "metadata": {
           "authors": [
             {
@@ -50399,6 +50397,18 @@
               "recid": 1309535
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "01",
+              "artid": "040",
+              "year": 2026,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1212538"
+              },
+              "page_start": "040",
+              "journal_title": "JCAP"
+            }
+          ],
           "citation_count": 11,
           "citation_count_without_self_citations": 10,
           "report_numbers": [
@@ -50416,18 +50426,6 @@
             },
             {
               "value": "KEK-TH-2731"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "01",
-              "artid": "040",
-              "year": 2026,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1212538"
-              },
-              "page_start": "040",
-              "journal_title": "JCAP"
             }
           ],
           "citeable": true,
@@ -56235,6 +56233,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-02-09T07:35:25.099595+00:00",
+        "id": "2937211",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2937211?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2937211?format=latex-eu",
@@ -56247,8 +56247,6 @@
       },
       {
         "created": "2025-06-04T08:12:49.894198+00:00",
-        "id": "2928683",
-        "updated": "2026-02-18T22:28:02.108750+00:00",
         "metadata": {
           "authors": [
             {
@@ -56380,8 +56378,6 @@
               "recid": 982834
             }
           ],
-          "citation_count": 4,
-          "citation_count_without_self_citations": 2,
           "publication_info": [
             {
               "journal_volume": "870",
@@ -56395,6 +56391,8 @@
               "journal_title": "Phys.Lett.B"
             }
           ],
+          "citation_count": 4,
+          "citation_count_without_self_citations": 2,
           "citeable": true,
           "copyright": [
             {
@@ -58130,6 +58128,8 @@
           ],
           "curated": false
         },
+        "updated": "2026-02-18T22:28:02.108750+00:00",
+        "id": "2928683",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2928683?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2928683?format=latex-eu",
@@ -58142,8 +58142,6 @@
       },
       {
         "created": "2025-04-24T04:20:23.586777+00:00",
-        "id": "2914985",
-        "updated": "2025-10-03T04:02:32.836245+00:00",
         "metadata": {
           "authors": [
             {
@@ -58271,8 +58269,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 60,
-          "citation_count_without_self_citations": 59,
           "publication_info": [
             {
               "journal_volume": "09",
@@ -58285,6 +58281,8 @@
               "journal_title": "JCAP"
             }
           ],
+          "citation_count": 60,
+          "citation_count_without_self_citations": 59,
           "citeable": true,
           "$schema": "https://inspirehep.net/schemas/records/hep.json",
           "keywords": [
@@ -61447,6 +61445,8 @@
           ],
           "curated": false
         },
+        "updated": "2025-10-03T04:02:32.836245+00:00",
+        "id": "2914985",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2914985?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2914985?format=latex-eu",
@@ -61459,8 +61459,6 @@
       },
       {
         "created": "2025-03-25T04:24:00.806520+00:00",
-        "id": "2903392",
-        "updated": "2026-02-11T04:04:45.236483+00:00",
         "metadata": {
           "authors": [
             {
@@ -61584,8 +61582,6 @@
               "recid": 982834
             }
           ],
-          "citation_count": 9,
-          "citation_count_without_self_citations": 7,
           "publication_info": [
             {
               "pubinfo_freetext": "JCAP10(2025)032",
@@ -61604,6 +61600,8 @@
               "journal_title": "JCAP"
             }
           ],
+          "citation_count": 9,
+          "citation_count_without_self_citations": 7,
           "citeable": true,
           "$schema": "https://inspirehep.net/schemas/records/hep.json",
           "references": [
@@ -64654,6 +64652,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-02-11T04:04:45.236483+00:00",
+        "id": "2903392",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2903392?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2903392?format=latex-eu",
@@ -64666,8 +64666,6 @@
       },
       {
         "created": "2025-03-07T04:14:46.978183+00:00",
-        "id": "2897402",
-        "updated": "2026-04-02T12:47:43.219486+00:00",
         "metadata": {
           "authors": [
             {
@@ -66545,6 +66543,8 @@
             }
           ]
         },
+        "updated": "2026-04-02T12:47:43.219486+00:00",
+        "id": "2897402",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2897402?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2897402?format=latex-eu",
@@ -66557,8 +66557,6 @@
       },
       {
         "created": "2025-03-04T04:18:47.529276+00:00",
-        "id": "2896243",
-        "updated": "2025-08-06T04:20:41.195328+00:00",
         "metadata": {
           "authors": [
             {
@@ -66702,14 +66700,6 @@
               "recid": 2897307
             }
           ],
-          "citation_count": 13,
-          "citation_count_without_self_citations": 12,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2692"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "07",
@@ -66720,6 +66710,14 @@
               },
               "page_start": "002",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 13,
+          "citation_count_without_self_citations": 12,
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2692"
             }
           ],
           "citeable": true,
@@ -70757,6 +70755,8 @@
           ],
           "curated": false
         },
+        "updated": "2025-08-06T04:20:41.195328+00:00",
+        "id": "2896243",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2896243?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2896243?format=latex-eu",
@@ -70769,8 +70769,6 @@
       },
       {
         "created": "2024-09-13T04:17:28.697521+00:00",
-        "id": "2827677",
-        "updated": "2025-08-06T04:20:42.194672+00:00",
         "metadata": {
           "authors": [
             {
@@ -70879,7 +70877,20 @@
               "recid": 1309535
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "12",
+              "artid": "194",
+              "year": 2024,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1213103"
+              },
+              "page_start": "194",
+              "journal_title": "JHEP"
+            }
+          ],
           "citation_count": 45,
+          "citation_count_without_self_citations": 42,
           "documents": [
             {
               "filename": "document",
@@ -70889,7 +70900,6 @@
               "url": "https://inspirehep.net/files/7ae837a3d5936aaed133b00ca78a889f"
             }
           ],
-          "citation_count_without_self_citations": 42,
           "report_numbers": [
             {
               "source": "arXiv",
@@ -70902,18 +70912,6 @@
             {
               "source": "arXiv",
               "value": "KEK-TH-2653"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "12",
-              "artid": "194",
-              "year": 2024,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1213103"
-              },
-              "page_start": "194",
-              "journal_title": "JHEP"
             }
           ],
           "citeable": true,
@@ -74397,6 +74395,8 @@
           ],
           "curated": false
         },
+        "updated": "2025-08-06T04:20:42.194672+00:00",
+        "id": "2827677",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2827677?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2827677?format=latex-eu",
@@ -74409,8 +74409,6 @@
       },
       {
         "created": "2024-07-24T04:25:36.645870+00:00",
-        "id": "2810388",
-        "updated": "2026-06-19T13:20:44.855279+00:00",
         "metadata": {
           "authors": [
             {
@@ -74614,6 +74612,18 @@
               "recid": 982946
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "10",
+              "artid": "080",
+              "year": 2024,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1212538"
+              },
+              "page_start": "080",
+              "journal_title": "JCAP"
+            }
+          ],
           "citation_count": 14,
           "citation_count_without_self_citations": 11,
           "report_numbers": [
@@ -74636,18 +74646,6 @@
             {
               "source": "arXiv",
               "value": "KEK-Cosmo-0351,\n  KEK-QUP-2024-0018"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "10",
-              "artid": "080",
-              "year": 2024,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1212538"
-              },
-              "page_start": "080",
-              "journal_title": "JCAP"
             }
           ],
           "citeable": true,
@@ -76417,6 +76415,8 @@
           ],
           "curated": false
         },
+        "updated": "2026-06-19T13:20:44.855279+00:00",
+        "id": "2810388",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2810388?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2810388?format=latex-eu",
@@ -76429,8 +76429,6 @@
       },
       {
         "created": "2024-05-24T03:49:02.953435+00:00",
-        "id": "2789266",
-        "updated": "2026-06-19T13:20:34.226890+00:00",
         "metadata": {
           "authors": [
             {
@@ -76592,18 +76590,6 @@
               "recid": 982946
             }
           ],
-          "citation_count": 6,
-          "citation_count_without_self_citations": 6,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2623"
-            },
-            {
-              "source": "arXiv",
-              "value": "TU-1234"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "09",
@@ -76614,6 +76600,18 @@
               },
               "page_start": "063",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 6,
+          "citation_count_without_self_citations": 6,
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2623"
+            },
+            {
+              "source": "arXiv",
+              "value": "TU-1234"
             }
           ],
           "citeable": true,
@@ -79248,6 +79246,8 @@
           ],
           "curated": false
         },
+        "updated": "2026-06-19T13:20:34.226890+00:00",
+        "id": "2789266",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2789266?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2789266?format=latex-eu",
@@ -79260,8 +79260,6 @@
       },
       {
         "created": "2024-02-23T03:50:01.457520+00:00",
-        "id": "2760880",
-        "updated": "2026-06-19T13:20:35.922592+00:00",
         "metadata": {
           "authors": [
             {
@@ -79377,27 +79375,6 @@
               "recid": 982946
             }
           ],
-          "citation_count": 14,
-          "documents": [
-            {
-              "filename": "document",
-              "fulltext": true,
-              "source": "Springer",
-              "key": "3c01c5c2f8f66c57e02eb7b623f3237a",
-              "url": "https://inspirehep.net/files/3c01c5c2f8f66c57e02eb7b623f3237a"
-            }
-          ],
-          "citation_count_without_self_citations": 12,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2602"
-            },
-            {
-              "source": "arXiv",
-              "value": "TU-1224"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "05",
@@ -79408,6 +79385,27 @@
               },
               "page_start": "174",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 14,
+          "citation_count_without_self_citations": 12,
+          "documents": [
+            {
+              "filename": "document",
+              "fulltext": true,
+              "source": "Springer",
+              "key": "3c01c5c2f8f66c57e02eb7b623f3237a",
+              "url": "https://inspirehep.net/files/3c01c5c2f8f66c57e02eb7b623f3237a"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2602"
+            },
+            {
+              "source": "arXiv",
+              "value": "TU-1224"
             }
           ],
           "citeable": true,
@@ -81720,6 +81718,8 @@
           ],
           "curated": false
         },
+        "updated": "2026-06-19T13:20:35.922592+00:00",
+        "id": "2760880",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2760880?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2760880?format=latex-eu",
@@ -81732,8 +81732,6 @@
       },
       {
         "created": "2024-02-09T03:42:58.804199+00:00",
-        "id": "2756735",
-        "updated": "2025-08-06T04:20:40.198740+00:00",
         "metadata": {
           "authors": [
             {
@@ -81885,6 +81883,18 @@
               "recid": 1309535
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "05",
+              "artid": "107",
+              "year": 2024,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1212538"
+              },
+              "page_start": "107",
+              "journal_title": "JCAP"
+            }
+          ],
           "citation_count": 27,
           "citation_count_without_self_citations": 25,
           "report_numbers": [
@@ -81899,18 +81909,6 @@
             {
               "source": "arXiv",
               "value": "CTPU-PTC-24-05"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "05",
-              "artid": "107",
-              "year": 2024,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1212538"
-              },
-              "page_start": "107",
-              "journal_title": "JCAP"
             }
           ],
           "citeable": true,
@@ -84925,6 +84923,8 @@
           ],
           "curated": true
         },
+        "updated": "2025-08-06T04:20:40.198740+00:00",
+        "id": "2756735",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2756735?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2756735?format=latex-eu",
@@ -84937,8 +84937,6 @@
       },
       {
         "created": "2023-09-21T02:58:16.507737+00:00",
-        "id": "2700457",
-        "updated": "2025-08-06T04:20:40.561708+00:00",
         "metadata": {
           "authors": [
             {
@@ -85119,18 +85117,6 @@
               "recid": 982834
             }
           ],
-          "citation_count": 45,
-          "citation_count_without_self_citations": 44,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2554"
-            },
-            {
-              "source": "arXiv",
-              "value": "KEK-Cosmo-0324"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "109",
@@ -85142,6 +85128,18 @@
               },
               "journal_issue": "4",
               "journal_title": "Phys.Rev.D"
+            }
+          ],
+          "citation_count": 45,
+          "citation_count_without_self_citations": 44,
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2554"
+            },
+            {
+              "source": "arXiv",
+              "value": "KEK-Cosmo-0324"
             }
           ],
           "citeable": true,
@@ -93889,6 +93887,8 @@
           ],
           "curated": true
         },
+        "updated": "2025-08-06T04:20:40.561708+00:00",
+        "id": "2700457",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2700457?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2700457?format=latex-eu",
@@ -93901,8 +93901,6 @@
       },
       {
         "created": "2023-08-31T02:52:11.832191+00:00",
-        "id": "2691934",
-        "updated": "2025-08-06T04:20:39.663134+00:00",
         "metadata": {
           "authors": [
             {
@@ -94034,6 +94032,19 @@
               "recid": 1309535
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "132",
+              "artid": "191501",
+              "material": "publication",
+              "year": 2024,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1214495"
+              },
+              "journal_issue": "19",
+              "journal_title": "Phys.Rev.Lett."
+            }
+          ],
           "citation_count": 9,
           "citation_count_without_self_citations": 8,
           "report_numbers": [
@@ -94048,19 +94059,6 @@
             {
               "source": "arXiv",
               "value": "RESCEU-19/23"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "132",
-              "artid": "191501",
-              "material": "publication",
-              "year": 2024,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1214495"
-              },
-              "journal_issue": "19",
-              "journal_title": "Phys.Rev.Lett."
             }
           ],
           "citeable": true,
@@ -96443,6 +96441,8 @@
           ],
           "curated": true
         },
+        "updated": "2025-08-06T04:20:39.663134+00:00",
+        "id": "2691934",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2691934?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2691934?format=latex-eu",
@@ -96455,8 +96455,6 @@
       },
       {
         "created": "2023-08-29T03:02:24.154504+00:00",
-        "id": "2691353",
-        "updated": "2025-08-06T04:20:40.934866+00:00",
         "metadata": {
           "authors": [
             {
@@ -96623,7 +96621,20 @@
               "recid": 1309535
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "01",
+              "artid": "014",
+              "year": 2024,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1213103"
+              },
+              "page_start": "014",
+              "journal_title": "JHEP"
+            }
+          ],
           "citation_count": 18,
+          "citation_count_without_self_citations": 14,
           "documents": [
             {
               "filename": "document",
@@ -96633,7 +96644,6 @@
               "url": "https://inspirehep.net/files/99297083908903a0b41d312e066e9cca"
             }
           ],
-          "citation_count_without_self_citations": 14,
           "report_numbers": [
             {
               "source": "arXiv",
@@ -96646,18 +96656,6 @@
             {
               "source": "arXiv",
               "value": "RESCEU-15/23"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "01",
-              "artid": "014",
-              "year": 2024,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1213103"
-              },
-              "page_start": "014",
-              "journal_title": "JHEP"
             }
           ],
           "citeable": true,
@@ -100261,6 +100259,8 @@
           ],
           "curated": true
         },
+        "updated": "2025-08-06T04:20:40.934866+00:00",
+        "id": "2691353",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2691353?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2691353?format=latex-eu",
@@ -100273,8 +100273,6 @@
       },
       {
         "created": "2023-04-14T03:06:20.905641+00:00",
-        "id": "2651145",
-        "updated": "2025-08-06T04:20:12.399409+00:00",
         "metadata": {
           "authors": [
             {
@@ -100515,6 +100513,20 @@
               "recid": 1663041
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "108",
+              "pubinfo_freetext": "Phys. Rev. D 108, 063529 (2023)",
+              "artid": "063529",
+              "material": "publication",
+              "year": 2023,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1613970"
+              },
+              "journal_issue": "6",
+              "journal_title": "Phys.Rev.D"
+            }
+          ],
           "citation_count": 18,
           "citation_count_without_self_citations": 10,
           "report_numbers": [
@@ -100533,20 +100545,6 @@
             {
               "source": "arXiv",
               "value": "MS-TP-23-13"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "108",
-              "pubinfo_freetext": "Phys. Rev. D 108, 063529 (2023)",
-              "artid": "063529",
-              "material": "publication",
-              "year": 2023,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1613970"
-              },
-              "journal_issue": "6",
-              "journal_title": "Phys.Rev.D"
             }
           ],
           "citeable": true,
@@ -104948,6 +104946,8 @@
           ],
           "curated": true
         },
+        "updated": "2025-08-06T04:20:12.399409+00:00",
+        "id": "2651145",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2651145?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2651145?format=latex-eu",
@@ -104960,8 +104960,6 @@
       },
       {
         "created": "2023-03-01T03:01:04.721286+00:00",
-        "id": "2637238",
-        "updated": "2026-04-02T12:05:57.376021+00:00",
         "metadata": {
           "authors": [
             {
@@ -105244,6 +105242,19 @@
               "recid": 1060297
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "108",
+              "artid": "016009",
+              "material": "publication",
+              "year": 2023,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1613970"
+              },
+              "journal_issue": "1",
+              "journal_title": "Phys.Rev.D"
+            }
+          ],
           "citation_count": 13,
           "citation_count_without_self_citations": 10,
           "report_numbers": [
@@ -105270,19 +105281,6 @@
             {
               "source": "arXiv",
               "value": "KEK-TH-2498"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "108",
-              "artid": "016009",
-              "material": "publication",
-              "year": 2023,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1613970"
-              },
-              "journal_issue": "1",
-              "journal_title": "Phys.Rev.D"
             }
           ],
           "citeable": true,
@@ -109792,6 +109790,8 @@
           ],
           "curated": false
         },
+        "updated": "2026-04-02T12:05:57.376021+00:00",
+        "id": "2637238",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2637238?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2637238?format=latex-eu",
@@ -109804,8 +109804,6 @@
       },
       {
         "created": "2022-10-13T03:40:57.821208+00:00",
-        "id": "2164686",
-        "updated": "2026-06-19T13:20:38.265849+00:00",
         "metadata": {
           "authors": [
             {
@@ -110069,7 +110067,20 @@
               "recid": 982946
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "01",
+              "artid": "053",
+              "year": 2023,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1213103"
+              },
+              "page_start": "053",
+              "journal_title": "JHEP"
+            }
+          ],
           "citation_count": 41,
+          "citation_count_without_self_citations": 18,
           "documents": [
             {
               "filename": "document",
@@ -110078,7 +110089,6 @@
               "url": "https://inspirehep.net/files/a7fee4b58c524d81eed80f695406c56a"
             }
           ],
-          "citation_count_without_self_citations": 18,
           "report_numbers": [
             {
               "source": "arXiv",
@@ -110099,18 +110109,6 @@
             {
               "source": "arXiv",
               "value": "TU-1170"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "01",
-              "artid": "053",
-              "year": 2023,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1213103"
-              },
-              "page_start": "053",
-              "journal_title": "JHEP"
             }
           ],
           "citeable": true,
@@ -114090,6 +114088,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-06-19T13:20:38.265849+00:00",
+        "id": "2164686",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2164686?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2164686?format=latex-eu",
@@ -114102,8 +114102,6 @@
       },
       {
         "created": "2022-10-13T04:17:38.226355+00:00",
-        "id": "2164775",
-        "updated": "2026-06-19T13:20:35.998626+00:00",
         "metadata": {
           "authors": [
             {
@@ -114315,6 +114313,18 @@
               "recid": 982946
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "01",
+              "artid": "027",
+              "year": 2023,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1212538"
+              },
+              "page_start": "027",
+              "journal_title": "JCAP"
+            }
+          ],
           "citation_count": 33,
           "citation_count_without_self_citations": 29,
           "report_numbers": [
@@ -114333,18 +114343,6 @@
             {
               "source": "arXiv",
               "value": "TU-1171"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "01",
-              "artid": "027",
-              "year": 2023,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1212538"
-              },
-              "page_start": "027",
-              "journal_title": "JCAP"
             }
           ],
           "citeable": true,
@@ -118667,6 +118665,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-06-19T13:20:35.998626+00:00",
+        "id": "2164775",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2164775?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2164775?format=latex-eu",
@@ -118679,8 +118679,6 @@
       },
       {
         "created": "2022-08-26T03:01:34.363165+00:00",
-        "id": "2141779",
-        "updated": "2026-06-19T13:20:41.838731+00:00",
         "metadata": {
           "authors": [
             {
@@ -118798,22 +118796,6 @@
               "recid": 982946
             }
           ],
-          "citation_count": 33,
-          "documents": [
-            {
-              "filename": "document",
-              "fulltext": true,
-              "key": "2e691ee2f867c74e78e6cfb070214528",
-              "url": "https://inspirehep.net/files/2e691ee2f867c74e78e6cfb070214528"
-            }
-          ],
-          "citation_count_without_self_citations": 28,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2443; TU-1165"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "10",
@@ -118824,6 +118806,22 @@
               },
               "page_start": "116",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 33,
+          "citation_count_without_self_citations": 28,
+          "documents": [
+            {
+              "filename": "document",
+              "fulltext": true,
+              "key": "2e691ee2f867c74e78e6cfb070214528",
+              "url": "https://inspirehep.net/files/2e691ee2f867c74e78e6cfb070214528"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2443; TU-1165"
             }
           ],
           "citeable": true,
@@ -121888,6 +121886,8 @@
           ],
           "curated": false
         },
+        "updated": "2026-06-19T13:20:41.838731+00:00",
+        "id": "2141779",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2141779?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2141779?format=latex-eu",
@@ -121900,8 +121900,6 @@
       },
       {
         "created": "2022-08-08T02:42:21.012563+00:00",
-        "id": "2132764",
-        "updated": "2026-06-19T13:20:34.613895+00:00",
         "metadata": {
           "authors": [
             {
@@ -122143,7 +122141,21 @@
               "recid": 982946
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "130",
+              "artid": "261803",
+              "material": "publication",
+              "year": 2023,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1214495"
+              },
+              "journal_issue": "26",
+              "journal_title": "Phys.Rev.Lett."
+            }
+          ],
           "citation_count": 36,
+          "citation_count_without_self_citations": 29,
           "documents": [
             {
               "filename": "Publication",
@@ -122154,7 +122166,6 @@
               "url": "https://inspirehep.net/files/77a0aeac0bee3709095f4caa85d190fe"
             }
           ],
-          "citation_count_without_self_citations": 29,
           "report_numbers": [
             {
               "source": "arXiv",
@@ -122175,19 +122186,6 @@
             {
               "source": "arXiv",
               "value": "TU-1164"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "130",
-              "artid": "261803",
-              "material": "publication",
-              "year": 2023,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1214495"
-              },
-              "journal_issue": "26",
-              "journal_title": "Phys.Rev.Lett."
             }
           ],
           "citeable": true,
@@ -125789,6 +125787,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-06-19T13:20:34.613895+00:00",
+        "id": "2132764",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2132764?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2132764?format=latex-eu",
@@ -125801,8 +125801,6 @@
       },
       {
         "created": "2022-06-27T02:56:44.868491+00:00",
-        "id": "2100489",
-        "updated": "2026-04-07T03:57:22.342939+00:00",
         "metadata": {
           "authors": [
             {
@@ -125965,14 +125963,6 @@
               "recid": 1316436
             }
           ],
-          "citation_count": 10,
-          "citation_count_without_self_citations": 10,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2434"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "12",
@@ -125983,6 +125973,14 @@
               },
               "page_start": "026",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 10,
+          "citation_count_without_self_citations": 10,
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2434"
             }
           ],
           "citeable": true,
@@ -127897,6 +127895,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-04-07T03:57:22.342939+00:00",
+        "id": "2100489",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2100489?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2100489?format=latex-eu",
@@ -127909,8 +127909,6 @@
       },
       {
         "created": "2022-06-16T03:14:01.228464+00:00",
-        "id": "2096424",
-        "updated": "2023-10-03T07:54:24.050623+00:00",
         "metadata": {
           "authors": [
             {
@@ -128126,22 +128124,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 4,
-          "documents": [
-            {
-              "filename": "document",
-              "fulltext": true,
-              "key": "b025d39dd66d73bb886cc74567553afe",
-              "url": "https://inspirehep.net/files/b025d39dd66d73bb886cc74567553afe"
-            }
-          ],
-          "citation_count_without_self_citations": 4,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2431"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "09",
@@ -128152,6 +128134,22 @@
               },
               "page_start": "218",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 4,
+          "citation_count_without_self_citations": 4,
+          "documents": [
+            {
+              "filename": "document",
+              "fulltext": true,
+              "key": "b025d39dd66d73bb886cc74567553afe",
+              "url": "https://inspirehep.net/files/b025d39dd66d73bb886cc74567553afe"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2431"
             }
           ],
           "citeable": true,
@@ -129542,6 +129540,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T07:54:24.050623+00:00",
+        "id": "2096424",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2096424?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2096424?format=latex-eu",
@@ -129554,8 +129554,6 @@
       },
       {
         "created": "2022-05-03T03:13:41.258662+00:00",
-        "id": "2075536",
-        "updated": "2023-10-03T08:00:39.972199+00:00",
         "metadata": {
           "authors": [
             {
@@ -129736,26 +129734,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 22,
-          "documents": [
-            {
-              "filename": "document",
-              "fulltext": true,
-              "key": "9e86e5e23979177ec6dd5b27d31ef2fa",
-              "url": "https://inspirehep.net/files/9e86e5e23979177ec6dd5b27d31ef2fa"
-            }
-          ],
-          "citation_count_without_self_citations": 9,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "CERN-TH-2022-075"
-            },
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2422"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "08",
@@ -129766,6 +129744,26 @@
               },
               "page_start": "234",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 22,
+          "citation_count_without_self_citations": 9,
+          "documents": [
+            {
+              "filename": "document",
+              "fulltext": true,
+              "key": "9e86e5e23979177ec6dd5b27d31ef2fa",
+              "url": "https://inspirehep.net/files/9e86e5e23979177ec6dd5b27d31ef2fa"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "CERN-TH-2022-075"
+            },
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2422"
             }
           ],
           "citeable": true,
@@ -131410,6 +131408,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T08:00:39.972199+00:00",
+        "id": "2075536",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2075536?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2075536?format=latex-eu",
@@ -131422,8 +131422,6 @@
       },
       {
         "created": "2022-04-25T04:01:27.644638+00:00",
-        "id": "2071392",
-        "updated": "2023-10-03T07:38:07.174173+00:00",
         "metadata": {
           "authors": [
             {
@@ -131589,7 +131587,20 @@
               "recid": 1309535
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "11",
+              "artid": "033",
+              "year": 2022,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1213103"
+              },
+              "page_start": "033",
+              "journal_title": "JHEP"
+            }
+          ],
           "citation_count": 7,
+          "citation_count_without_self_citations": 7,
           "documents": [
             {
               "filename": "document",
@@ -131598,7 +131609,6 @@
               "url": "https://inspirehep.net/files/f2d50740e6630709066e8d807a78c5f7"
             }
           ],
-          "citation_count_without_self_citations": 7,
           "report_numbers": [
             {
               "source": "arXiv",
@@ -131615,18 +131625,6 @@
             {
               "source": "arXiv",
               "value": "KEK-TH-2415"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "11",
-              "artid": "033",
-              "year": 2022,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1213103"
-              },
-              "page_start": "033",
-              "journal_title": "JHEP"
             }
           ],
           "citeable": true,
@@ -133152,6 +133150,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T07:38:07.174173+00:00",
+        "id": "2071392",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2071392?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2071392?format=latex-eu",
@@ -133164,8 +133164,6 @@
       },
       {
         "created": "2022-04-05T03:03:39.319670+00:00",
-        "id": "2062395",
-        "updated": "2026-04-07T03:57:24.416952+00:00",
         "metadata": {
           "authors": [
             {
@@ -133340,18 +133338,6 @@
               "recid": 1316436
             }
           ],
-          "citation_count": 36,
-          "citation_count_without_self_citations": 29,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "RESCEU-3/22"
-            },
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2402"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "09",
@@ -133362,6 +133348,18 @@
               },
               "page_start": "023",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 36,
+          "citation_count_without_self_citations": 29,
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "RESCEU-3/22"
+            },
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2402"
             }
           ],
           "citeable": true,
@@ -136489,6 +136487,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-04-07T03:57:24.416952+00:00",
+        "id": "2062395",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/2062395?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/2062395?format=latex-eu",
@@ -136501,8 +136501,6 @@
       },
       {
         "created": "2021-12-24T03:05:37.846817+00:00",
-        "id": "1996675",
-        "updated": "2023-10-03T10:04:42.010974+00:00",
         "metadata": {
           "authors": [
             {
@@ -136686,26 +136684,6 @@
               "recid": 1060297
             }
           ],
-          "citation_count": 38,
-          "documents": [
-            {
-              "filename": "document",
-              "fulltext": true,
-              "key": "aa5c9512e06a9d18fb6dc3c80a2f3b27",
-              "url": "https://inspirehep.net/files/aa5c9512e06a9d18fb6dc3c80a2f3b27"
-            }
-          ],
-          "citation_count_without_self_citations": 27,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "TU-1140"
-            },
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2379"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "05",
@@ -136716,6 +136694,26 @@
               },
               "page_start": "087",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 38,
+          "citation_count_without_self_citations": 27,
+          "documents": [
+            {
+              "filename": "document",
+              "fulltext": true,
+              "key": "aa5c9512e06a9d18fb6dc3c80a2f3b27",
+              "url": "https://inspirehep.net/files/aa5c9512e06a9d18fb6dc3c80a2f3b27"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "TU-1140"
+            },
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2379"
             }
           ],
           "citeable": true,
@@ -139641,6 +139639,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T10:04:42.010974+00:00",
+        "id": "1996675",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1996675?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1996675?format=latex-eu",
@@ -139653,8 +139653,6 @@
       },
       {
         "created": "2021-11-08T02:41:18.787517+00:00",
-        "id": "1961465",
-        "updated": "2026-06-19T13:20:35.121847+00:00",
         "metadata": {
           "authors": [
             {
@@ -139777,6 +139775,19 @@
               "recid": 982946
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "129",
+              "artid": "011803",
+              "material": "publication",
+              "year": 2022,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1214495"
+              },
+              "journal_issue": "1",
+              "journal_title": "Phys.Rev.Lett."
+            }
+          ],
           "citation_count": 27,
           "citation_count_without_self_citations": 22,
           "report_numbers": [
@@ -139791,19 +139802,6 @@
             {
               "source": "arXiv",
               "value": "TU-1137"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "129",
-              "artid": "011803",
-              "material": "publication",
-              "year": 2022,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1214495"
-              },
-              "journal_issue": "1",
-              "journal_title": "Phys.Rev.Lett."
             }
           ],
           "citeable": true,
@@ -147144,6 +147142,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-06-19T13:20:35.121847+00:00",
+        "id": "1961465",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1961465?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1961465?format=latex-eu",
@@ -147156,8 +147156,6 @@
       },
       {
         "created": "2021-10-08T02:51:40.175558+00:00",
-        "id": "1940015",
-        "updated": "2024-02-19T11:16:48.099638+00:00",
         "metadata": {
           "authors": [
             {
@@ -147362,14 +147360,6 @@
               "recid": 1775969
             }
           ],
-          "citation_count": 17,
-          "citation_count_without_self_citations": 8,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2349"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "105",
@@ -147382,6 +147372,14 @@
               },
               "journal_issue": "10",
               "journal_title": "Phys.Rev.D"
+            }
+          ],
+          "citation_count": 17,
+          "citation_count_without_self_citations": 8,
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2349"
             }
           ],
           "citeable": true,
@@ -148829,6 +148827,8 @@
           ],
           "curated": true
         },
+        "updated": "2024-02-19T11:16:48.099638+00:00",
+        "id": "1940015",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1940015?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1940015?format=latex-eu",
@@ -148841,8 +148841,6 @@
       },
       {
         "created": "2021-07-09T03:00:22.443489+00:00",
-        "id": "1879671",
-        "updated": "2023-10-03T09:07:45.865220+00:00",
         "metadata": {
           "authors": [
             {
@@ -149039,26 +149037,6 @@
               "recid": 1470862
             }
           ],
-          "citation_count": 58,
-          "documents": [
-            {
-              "filename": "document",
-              "fulltext": true,
-              "key": "7615e6dca1f1a72b380bb4c4d9687ef6",
-              "url": "https://inspirehep.net/files/7615e6dca1f1a72b380bb4c4d9687ef6"
-            }
-          ],
-          "citation_count_without_self_citations": 32,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2334"
-            },
-            {
-              "source": "arXiv",
-              "value": "MIT-CTP/5313"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "01",
@@ -149069,6 +149047,26 @@
               },
               "page_start": "137",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 58,
+          "citation_count_without_self_citations": 32,
+          "documents": [
+            {
+              "filename": "document",
+              "fulltext": true,
+              "key": "7615e6dca1f1a72b380bb4c4d9687ef6",
+              "url": "https://inspirehep.net/files/7615e6dca1f1a72b380bb4c4d9687ef6"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2334"
+            },
+            {
+              "source": "arXiv",
+              "value": "MIT-CTP/5313"
             }
           ],
           "citeable": true,
@@ -158939,6 +158937,8 @@
           ],
           "curated": false
         },
+        "updated": "2023-10-03T09:07:45.865220+00:00",
+        "id": "1879671",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1879671?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1879671?format=latex-eu",
@@ -158951,8 +158951,6 @@
       },
       {
         "created": "2021-01-14T00:00:00+00:00",
-        "id": "1840549",
-        "updated": "2023-10-03T08:15:42.855136+00:00",
         "metadata": {
           "authors": [
             {
@@ -159097,27 +159095,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 32,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "6c10ccdbb2087081cd9ef239f3479124",
-              "url": "https://inspirehep.net/files/6c10ccdbb2087081cd9ef239f3479124"
-            }
-          ],
-          "citation_count_without_self_citations": 30,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "DESY-21-006"
-            },
-            {
-              "source": "arXiv",
-              "value": "CERN-TH-2021-010"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "05",
@@ -159128,6 +159105,27 @@
               },
               "page_start": "001",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 32,
+          "citation_count_without_self_citations": 30,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "6c10ccdbb2087081cd9ef239f3479124",
+              "url": "https://inspirehep.net/files/6c10ccdbb2087081cd9ef239f3479124"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "DESY-21-006"
+            },
+            {
+              "source": "arXiv",
+              "value": "CERN-TH-2021-010"
             }
           ],
           "citeable": true,
@@ -160538,6 +160536,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T08:15:42.855136+00:00",
+        "id": "1840549",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1840549?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1840549?format=latex-eu",
@@ -160550,8 +160550,6 @@
       },
       {
         "created": "2020-11-19T00:00:00+00:00",
-        "id": "1831069",
-        "updated": "2026-06-19T13:20:35.895651+00:00",
         "metadata": {
           "authors": [
             {
@@ -160784,7 +160782,22 @@
               "recid": 982946
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "126",
+              "pubinfo_freetext": "Phys. Rev. Lett. 126, 201802 (2021)",
+              "artid": "201802",
+              "material": "publication",
+              "year": 2021,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1214495"
+              },
+              "journal_issue": "20",
+              "journal_title": "Phys.Rev.Lett."
+            }
+          ],
           "citation_count": 75,
+          "citation_count_without_self_citations": 54,
           "documents": [
             {
               "filename": "scoap3-fulltext.pdf",
@@ -160794,7 +160807,6 @@
               "url": "https://inspirehep.net/files/3e8c3f94d8b7dd86ae971b803628d72b"
             }
           ],
-          "citation_count_without_self_citations": 54,
           "report_numbers": [
             {
               "source": "arXiv",
@@ -160811,20 +160823,6 @@
             {
               "source": "arXiv",
               "value": "TU-1112"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "126",
-              "pubinfo_freetext": "Phys. Rev. Lett. 126, 201802 (2021)",
-              "artid": "201802",
-              "material": "publication",
-              "year": 2021,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1214495"
-              },
-              "journal_issue": "20",
-              "journal_title": "Phys.Rev.Lett."
             }
           ],
           "citeable": true,
@@ -164029,6 +164027,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-06-19T13:20:35.895651+00:00",
+        "id": "1831069",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1831069?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1831069?format=latex-eu",
@@ -164041,8 +164041,6 @@
       },
       {
         "created": "2020-11-04T00:00:00+00:00",
-        "id": "1827858",
-        "updated": "2024-08-09T12:47:19.719696+00:00",
         "metadata": {
           "authors": [
             {
@@ -164249,30 +164247,6 @@
               "recid": 982834
             }
           ],
-          "citation_count": 98,
-          "documents": [
-            {
-              "filename": "10.1103_PhysRevLett.126.131301.pdf",
-              "description": "Fulltext from Publisher",
-              "key": "8f7af1fe60a24c8f4558f5c71c1be93c",
-              "url": "https://inspirehep.net/files/8f7af1fe60a24c8f4558f5c71c1be93c"
-            }
-          ],
-          "citation_count_without_self_citations": 87,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "CERN-TH-2020-182"
-            },
-            {
-              "source": "arXiv",
-              "value": "DESY-20-188"
-            },
-            {
-              "source": "arXiv",
-              "value": "DESY 20-188"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "126",
@@ -164285,6 +164259,30 @@
               },
               "journal_issue": "13",
               "journal_title": "Phys.Rev.Lett."
+            }
+          ],
+          "citation_count": 98,
+          "citation_count_without_self_citations": 87,
+          "documents": [
+            {
+              "filename": "10.1103_PhysRevLett.126.131301.pdf",
+              "description": "Fulltext from Publisher",
+              "key": "8f7af1fe60a24c8f4558f5c71c1be93c",
+              "url": "https://inspirehep.net/files/8f7af1fe60a24c8f4558f5c71c1be93c"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "CERN-TH-2020-182"
+            },
+            {
+              "source": "arXiv",
+              "value": "DESY-20-188"
+            },
+            {
+              "source": "arXiv",
+              "value": "DESY 20-188"
             }
           ],
           "citeable": true,
@@ -168630,6 +168628,8 @@
           ],
           "curated": true
         },
+        "updated": "2024-08-09T12:47:19.719696+00:00",
+        "id": "1827858",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1827858?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1827858?format=latex-eu",
@@ -168642,8 +168642,6 @@
       },
       {
         "created": "2020-08-05T00:00:00+00:00",
-        "id": "1810045",
-        "updated": "2023-10-03T09:11:15.834080+00:00",
         "metadata": {
           "authors": [
             {
@@ -168771,27 +168769,6 @@
               "recid": 1589979
             }
           ],
-          "citation_count": 43,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "56249f5ae4a02616cf53f76eada06700",
-              "url": "https://inspirehep.net/files/56249f5ae4a02616cf53f76eada06700"
-            }
-          ],
-          "citation_count_without_self_citations": 35,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "DESY 20-130"
-            },
-            {
-              "source": "arXiv",
-              "value": "DESY-20-130"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "02",
@@ -168802,6 +168779,27 @@
               },
               "page_start": "109",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 43,
+          "citation_count_without_self_citations": 35,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "56249f5ae4a02616cf53f76eada06700",
+              "url": "https://inspirehep.net/files/56249f5ae4a02616cf53f76eada06700"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "DESY 20-130"
+            },
+            {
+              "source": "arXiv",
+              "value": "DESY-20-130"
             }
           ],
           "citeable": true,
@@ -171159,6 +171157,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T09:11:15.834080+00:00",
+        "id": "1810045",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1810045?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1810045?format=latex-eu",
@@ -171171,8 +171171,6 @@
       },
       {
         "created": "2020-06-08T00:00:00+00:00",
-        "id": "1799619",
-        "updated": "2026-06-19T13:20:36.020736+00:00",
         "metadata": {
           "authors": [
             {
@@ -171386,7 +171384,20 @@
               "recid": 982946
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "08",
+              "artid": "096",
+              "year": 2020,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1213103"
+              },
+              "page_start": "096",
+              "journal_title": "JHEP"
+            }
+          ],
           "citation_count": 103,
+          "citation_count_without_self_citations": 89,
           "documents": [
             {
               "filename": "scoap",
@@ -171396,7 +171407,6 @@
               "url": "https://inspirehep.net/files/92dd3f1949fcbb248f58fbd112b36fea"
             }
           ],
-          "citation_count_without_self_citations": 89,
           "report_numbers": [
             {
               "source": "arXiv",
@@ -171413,18 +171423,6 @@
             {
               "source": "arXiv",
               "value": "TU-1102"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "08",
-              "artid": "096",
-              "year": 2020,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1213103"
-              },
-              "page_start": "096",
-              "journal_title": "JHEP"
             }
           ],
           "citeable": true,
@@ -172949,6 +172947,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-06-19T13:20:36.020736+00:00",
+        "id": "1799619",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1799619?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1799619?format=latex-eu",
@@ -172961,8 +172961,6 @@
       },
       {
         "created": "2020-03-25T00:00:00+00:00",
-        "id": "1787827",
-        "updated": "2023-12-13T12:12:31.867306+00:00",
         "metadata": {
           "authors": [
             {
@@ -173151,6 +173149,17 @@
               "recid": 982834
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "101",
+              "pubinfo_freetext": "Phys. Rev. D 101, 123533 (2020)",
+              "artid": "123533",
+              "material": "publication",
+              "year": 2020,
+              "journal_issue": "12",
+              "journal_title": "Phys.Rev.D"
+            }
+          ],
           "citation_count": 221,
           "citation_count_without_self_citations": 206,
           "report_numbers": [
@@ -173169,17 +173178,6 @@
             {
               "source": "arXiv",
               "value": "CTPU-PTC-20-05"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "101",
-              "pubinfo_freetext": "Phys. Rev. D 101, 123533 (2020)",
-              "artid": "123533",
-              "material": "publication",
-              "year": 2020,
-              "journal_issue": "12",
-              "journal_title": "Phys.Rev.D"
             }
           ],
           "citeable": true,
@@ -178617,6 +178615,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-12-13T12:12:31.867306+00:00",
+        "id": "1787827",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1787827?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1787827?format=latex-eu",
@@ -178629,8 +178629,6 @@
       },
       {
         "created": "2020-02-28T00:00:00+00:00",
-        "id": "1782641",
-        "updated": "2023-10-03T09:13:54.504895+00:00",
         "metadata": {
           "authors": [
             {
@@ -178766,27 +178764,6 @@
               "recid": 1589979
             }
           ],
-          "citation_count": 45,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "0cc1dfb47c46266c6f2ad5da5ab8d577",
-              "url": "https://inspirehep.net/files/0cc1dfb47c46266c6f2ad5da5ab8d577"
-            }
-          ],
-          "citation_count_without_self_citations": 33,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "DESY 20-031"
-            },
-            {
-              "source": "arXiv",
-              "value": "DESY-20-031"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "11",
@@ -178797,6 +178774,27 @@
               },
               "page_start": "011",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 45,
+          "citation_count_without_self_citations": 33,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "0cc1dfb47c46266c6f2ad5da5ab8d577",
+              "url": "https://inspirehep.net/files/0cc1dfb47c46266c6f2ad5da5ab8d577"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "DESY 20-031"
+            },
+            {
+              "source": "arXiv",
+              "value": "DESY-20-031"
             }
           ],
           "citeable": true,
@@ -181014,6 +181012,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T09:13:54.504895+00:00",
+        "id": "1782641",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1782641?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1782641?format=latex-eu",
@@ -181026,8 +181026,6 @@
       },
       {
         "created": "2020-02-18T00:00:00+00:00",
-        "id": "1781025",
-        "updated": "2025-02-10T00:49:45.839206+00:00",
         "metadata": {
           "authors": [
             {
@@ -181214,23 +181212,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 50,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "90bf3d6810aa1d9b5b97e2952d253451",
-              "url": "https://inspirehep.net/files/90bf3d6810aa1d9b5b97e2952d253451"
-            }
-          ],
-          "citation_count_without_self_citations": 38,
-          "report_numbers": [
-            {
-              "source": "DESY",
-              "value": "DESY-20-022"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "09",
@@ -181241,6 +181222,23 @@
               },
               "page_start": "086",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 50,
+          "citation_count_without_self_citations": 38,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "90bf3d6810aa1d9b5b97e2952d253451",
+              "url": "https://inspirehep.net/files/90bf3d6810aa1d9b5b97e2952d253451"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "DESY",
+              "value": "DESY-20-022"
             }
           ],
           "citeable": true,
@@ -187250,6 +187248,8 @@
           ],
           "curated": true
         },
+        "updated": "2025-02-10T00:49:45.839206+00:00",
+        "id": "1781025",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1781025?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1781025?format=latex-eu",
@@ -187262,8 +187262,6 @@
       },
       {
         "created": "2019-10-25T00:00:00+00:00",
-        "id": "1760744",
-        "updated": "2023-03-07T05:51:44.809499+00:00",
         "metadata": {
           "authors": [
             {
@@ -187372,25 +187370,6 @@
               "recid": 1050246
             }
           ],
-          "citation_count": 35,
-          "documents": [
-            {
-              "filename": "scoap3-fulltext.pdf",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "de0b4560d9a425cdd25c7aff3319ae92",
-              "url": "https://inspirehep.net/files/de0b4560d9a425cdd25c7aff3319ae92"
-            }
-          ],
-          "citation_count_without_self_citations": 26,
-          "report_numbers": [
-            {
-              "value": "DESY-19-181"
-            },
-            {
-              "value": "IPMU19-0148"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "124",
@@ -187403,6 +187382,25 @@
               },
               "journal_issue": "16",
               "journal_title": "Phys.Rev.Lett."
+            }
+          ],
+          "citation_count": 35,
+          "citation_count_without_self_citations": 26,
+          "documents": [
+            {
+              "filename": "scoap3-fulltext.pdf",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "de0b4560d9a425cdd25c7aff3319ae92",
+              "url": "https://inspirehep.net/files/de0b4560d9a425cdd25c7aff3319ae92"
+            }
+          ],
+          "report_numbers": [
+            {
+              "value": "DESY-19-181"
+            },
+            {
+              "value": "IPMU19-0148"
             }
           ],
           "citeable": true,
@@ -192715,6 +192713,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T05:51:44.809499+00:00",
+        "id": "1760744",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1760744?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1760744?format=latex-eu",
@@ -192727,8 +192727,6 @@
       },
       {
         "created": "2019-10-04T00:00:00+00:00",
-        "id": "1757411",
-        "updated": "2023-10-03T08:40:01.893749+00:00",
         "metadata": {
           "authors": [
             {
@@ -192857,27 +192855,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 93,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "7cc64ea413983d2e6940f4158c3fb3b4",
-              "url": "https://inspirehep.net/files/7cc64ea413983d2e6940f4158c3fb3b4"
-            }
-          ],
-          "citation_count_without_self_citations": 80,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "DESY-19-166"
-            },
-            {
-              "source": "arXiv",
-              "value": "DESY 19-166"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "02",
@@ -192890,6 +192867,27 @@
               },
               "page_start": "055",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 93,
+          "citation_count_without_self_citations": 80,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "7cc64ea413983d2e6940f4158c3fb3b4",
+              "url": "https://inspirehep.net/files/7cc64ea413983d2e6940f4158c3fb3b4"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "DESY-19-166"
+            },
+            {
+              "source": "arXiv",
+              "value": "DESY 19-166"
             }
           ],
           "citeable": true,
@@ -195078,6 +195076,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T08:40:01.893749+00:00",
+        "id": "1757411",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1757411?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1757411?format=latex-eu",
@@ -195090,8 +195090,6 @@
       },
       {
         "created": "2019-06-03T00:00:00+00:00",
-        "id": "1737620",
-        "updated": "2023-10-03T07:29:45.827705+00:00",
         "metadata": {
           "authors": [
             {
@@ -195231,17 +195229,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 99,
-          "citation_count_without_self_citations": 81,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "DESY 19-084"
-            },
-            {
-              "value": "DESY-19-084"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "10",
@@ -195254,6 +195241,17 @@
               },
               "page_start": "032",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 99,
+          "citation_count_without_self_citations": 81,
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "DESY 19-084"
+            },
+            {
+              "value": "DESY-19-084"
             }
           ],
           "citeable": true,
@@ -197538,6 +197536,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T07:29:45.827705+00:00",
+        "id": "1737620",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1737620?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1737620?format=latex-eu",
@@ -197550,8 +197550,6 @@
       },
       {
         "created": "2019-02-01T00:00:00+00:00",
-        "id": "1717870",
-        "updated": "2023-03-07T04:13:03.233315+00:00",
         "metadata": {
           "authors": [
             {
@@ -197681,27 +197679,6 @@
               "recid": 982946
             }
           ],
-          "citation_count": 80,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "3fbb63657c00670136a9eaa2191b91a3",
-              "url": "https://inspirehep.net/files/3fbb63657c00670136a9eaa2191b91a3"
-            }
-          ],
-          "citation_count_without_self_citations": 66,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "DESY 19-014"
-            },
-            {
-              "source": "arXiv",
-              "value": "DESY-19-014"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "07",
@@ -197712,6 +197689,27 @@
               },
               "page_start": "059",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 80,
+          "citation_count_without_self_citations": 66,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "3fbb63657c00670136a9eaa2191b91a3",
+              "url": "https://inspirehep.net/files/3fbb63657c00670136a9eaa2191b91a3"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "DESY 19-014"
+            },
+            {
+              "source": "arXiv",
+              "value": "DESY-19-014"
             }
           ],
           "citeable": true,
@@ -198795,6 +198793,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T04:13:03.233315+00:00",
+        "id": "1717870",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1717870?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1717870?format=latex-eu",
@@ -198807,8 +198807,6 @@
       },
       {
         "created": "2018-12-20T00:00:00+00:00",
-        "id": "1710080",
-        "updated": "2023-10-03T07:30:38.656576+00:00",
         "metadata": {
           "authors": [
             {
@@ -198996,31 +198994,6 @@
               "recid": 1069270
             }
           ],
-          "citation_count": 35,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "cb6a7373fd6a1178a230566a13e37e0e",
-              "url": "https://inspirehep.net/files/cb6a7373fd6a1178a230566a13e37e0e"
-            }
-          ],
-          "citation_count_without_self_citations": 27,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "DESY-18-223"
-            },
-            {
-              "source": "arXiv",
-              "value": "DESY 18-223"
-            },
-            {
-              "source": "arXiv",
-              "value": "KEK-TH-2090"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "03",
@@ -199033,6 +199006,31 @@
               },
               "page_start": "111",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 35,
+          "citation_count_without_self_citations": 27,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "cb6a7373fd6a1178a230566a13e37e0e",
+              "url": "https://inspirehep.net/files/cb6a7373fd6a1178a230566a13e37e0e"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "DESY-18-223"
+            },
+            {
+              "source": "arXiv",
+              "value": "DESY 18-223"
+            },
+            {
+              "source": "arXiv",
+              "value": "KEK-TH-2090"
             }
           ],
           "citeable": true,
@@ -200709,6 +200707,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T07:30:38.656576+00:00",
+        "id": "1710080",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1710080?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1710080?format=latex-eu",
@@ -200721,8 +200721,6 @@
       },
       {
         "created": "2018-08-21T00:00:00+00:00",
-        "id": "1688890",
-        "updated": "2023-03-07T06:38:50.079691+00:00",
         "metadata": {
           "authors": [
             {
@@ -200825,22 +200823,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 49,
-          "documents": [
-            {
-              "filename": "scoap3-fulltext.pdf",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "27fe25aa6ac40c83387b60ec0d5e2c7d",
-              "url": "https://inspirehep.net/files/27fe25aa6ac40c83387b60ec0d5e2c7d"
-            }
-          ],
-          "citation_count_without_self_citations": 42,
-          "report_numbers": [
-            {
-              "value": "DESY-18-123"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "98",
@@ -200850,6 +200832,22 @@
               "year": 2018,
               "journal_issue": "11",
               "journal_title": "Phys.Rev.D"
+            }
+          ],
+          "citation_count": 49,
+          "citation_count_without_self_citations": 42,
+          "documents": [
+            {
+              "filename": "scoap3-fulltext.pdf",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "27fe25aa6ac40c83387b60ec0d5e2c7d",
+              "url": "https://inspirehep.net/files/27fe25aa6ac40c83387b60ec0d5e2c7d"
+            }
+          ],
+          "report_numbers": [
+            {
+              "value": "DESY-18-123"
             }
           ],
           "citeable": true,
@@ -204075,6 +204073,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T06:38:50.079691+00:00",
+        "id": "1688890",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1688890?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1688890?format=latex-eu",
@@ -204087,8 +204087,6 @@
       },
       {
         "created": "2018-07-27T00:00:00+00:00",
-        "id": "1683958",
-        "updated": "2024-08-28T01:00:08.579246+00:00",
         "metadata": {
           "authors": [
             {
@@ -204250,27 +204248,6 @@
               "recid": 982946
             }
           ],
-          "citation_count": 46,
-          "documents": [
-            {
-              "filename": "scoap3-fulltext.pdf",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "e8ada67ff29e815f3de4f88fdb47966b",
-              "url": "https://inspirehep.net/files/e8ada67ff29e815f3de4f88fdb47966b"
-            }
-          ],
-          "citation_count_without_self_citations": 37,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "DESY-18-124"
-            },
-            {
-              "source": "arXiv",
-              "value": "DESY 18-124"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "99",
@@ -204280,6 +204257,27 @@
               "year": 2019,
               "journal_issue": "12",
               "journal_title": "Phys.Rev.D"
+            }
+          ],
+          "citation_count": 46,
+          "citation_count_without_self_citations": 37,
+          "documents": [
+            {
+              "filename": "scoap3-fulltext.pdf",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "e8ada67ff29e815f3de4f88fdb47966b",
+              "url": "https://inspirehep.net/files/e8ada67ff29e815f3de4f88fdb47966b"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "DESY-18-124"
+            },
+            {
+              "source": "arXiv",
+              "value": "DESY 18-124"
             }
           ],
           "citeable": true,
@@ -205996,6 +205994,8 @@
           ],
           "curated": true
         },
+        "updated": "2024-08-28T01:00:08.579246+00:00",
+        "id": "1683958",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1683958?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1683958?format=latex-eu",
@@ -206008,8 +206008,6 @@
       },
       {
         "created": "2018-06-25T00:00:00+00:00",
-        "id": "1679252",
-        "updated": "2023-10-03T08:49:44.494078+00:00",
         "metadata": {
           "authors": [
             {
@@ -206077,17 +206075,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 151,
-          "citation_count_without_self_citations": 126,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "DESY 18-098"
-            },
-            {
-              "value": "DESY-18-098"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "11",
@@ -206100,6 +206087,17 @@
               },
               "page_start": "020",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 151,
+          "citation_count_without_self_citations": 126,
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "DESY 18-098"
+            },
+            {
+              "value": "DESY-18-098"
             }
           ],
           "citeable": true,
@@ -210611,6 +210609,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T08:49:44.494078+00:00",
+        "id": "1679252",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1679252?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1679252?format=latex-eu",
@@ -210623,8 +210623,6 @@
       },
       {
         "created": "2017-11-17T00:00:00+00:00",
-        "id": "1636737",
-        "updated": "2025-07-17T14:20:33.961342+00:00",
         "metadata": {
           "authors": [
             {
@@ -210778,6 +210776,15 @@
               "recid": 982834
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "97",
+              "artid": "043514",
+              "year": 2018,
+              "journal_issue": "4",
+              "journal_title": "Phys.Rev.D"
+            }
+          ],
           "citation_count": 171,
           "citation_count_without_self_citations": 148,
           "report_numbers": [
@@ -210786,15 +210793,6 @@
             },
             {
               "value": "DESY-17-190"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "97",
-              "artid": "043514",
-              "year": 2018,
-              "journal_issue": "4",
-              "journal_title": "Phys.Rev.D"
             }
           ],
           "citeable": true,
@@ -216488,6 +216486,8 @@
           ],
           "curated": true
         },
+        "updated": "2025-07-17T14:20:33.961342+00:00",
+        "id": "1636737",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1636737?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1636737?format=latex-eu",
@@ -216500,8 +216500,6 @@
       },
       {
         "created": "2017-11-27T00:00:00+00:00",
-        "id": "1638332",
-        "updated": "2023-03-07T02:22:05.522037+00:00",
         "metadata": {
           "authors": [
             {
@@ -216745,6 +216743,15 @@
               "recid": 982834
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "97",
+              "artid": "123512",
+              "year": 2018,
+              "journal_issue": "12",
+              "journal_title": "Phys.Rev.D"
+            }
+          ],
           "citation_count": 143,
           "citation_count_without_self_citations": 124,
           "report_numbers": [
@@ -216753,15 +216760,6 @@
             },
             {
               "value": "DESY-17-209"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "97",
-              "artid": "123512",
-              "year": 2018,
-              "journal_issue": "12",
-              "journal_title": "Phys.Rev.D"
             }
           ],
           "citeable": true,
@@ -221868,6 +221866,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T02:22:05.522037+00:00",
+        "id": "1638332",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1638332?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1638332?format=latex-eu",
@@ -221880,8 +221880,6 @@
       },
       {
         "created": "2017-09-25T00:00:00+00:00",
-        "id": "1625098",
-        "updated": "2026-04-07T03:57:21.652570+00:00",
         "metadata": {
           "authors": [
             {
@@ -222150,13 +222148,6 @@
               "recid": 982834
             }
           ],
-          "citation_count": 13,
-          "citation_count_without_self_citations": 8,
-          "report_numbers": [
-            {
-              "value": "IPMU-17-0133"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "96",
@@ -222164,6 +222155,13 @@
               "year": 2017,
               "journal_issue": "12",
               "journal_title": "Phys.Rev.D"
+            }
+          ],
+          "citation_count": 13,
+          "citation_count_without_self_citations": 8,
+          "report_numbers": [
+            {
+              "value": "IPMU-17-0133"
             }
           ],
           "citeable": true,
@@ -227809,6 +227807,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-04-07T03:57:21.652570+00:00",
+        "id": "1625098",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1625098?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1625098?format=latex-eu",
@@ -227821,8 +227821,6 @@
       },
       {
         "created": "2017-06-28T00:00:00+00:00",
-        "id": "1607778",
-        "updated": "2023-03-07T01:07:26.335192+00:00",
         "metadata": {
           "authors": [
             {
@@ -227930,16 +227928,6 @@
               "recid": 1060297
             }
           ],
-          "citation_count": 25,
-          "citation_count_without_self_citations": 16,
-          "report_numbers": [
-            {
-              "value": "UT-17-21"
-            },
-            {
-              "value": "IPMU-17-0090"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "12",
@@ -227950,6 +227938,16 @@
               },
               "page_start": "030",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 25,
+          "citation_count_without_self_citations": 16,
+          "report_numbers": [
+            {
+              "value": "UT-17-21"
+            },
+            {
+              "value": "IPMU-17-0090"
             }
           ],
           "citeable": true,
@@ -231603,6 +231601,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T01:07:26.335192+00:00",
+        "id": "1607778",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1607778?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1607778?format=latex-eu",
@@ -231615,8 +231615,6 @@
       },
       {
         "created": "2017-06-15T00:00:00+00:00",
-        "id": "1605120",
-        "updated": "2023-03-07T02:15:08.724069+00:00",
         "metadata": {
           "authors": [
             {
@@ -231684,13 +231682,6 @@
               "recid": 982946
             }
           ],
-          "citation_count": 82,
-          "citation_count_without_self_citations": 76,
-          "report_numbers": [
-            {
-              "value": "IPMU-17-0069"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "96",
@@ -231698,6 +231689,13 @@
               "year": 2017,
               "journal_issue": "10",
               "journal_title": "Phys.Rev.D"
+            }
+          ],
+          "citation_count": 82,
+          "citation_count_without_self_citations": 76,
+          "report_numbers": [
+            {
+              "value": "IPMU-17-0069"
             }
           ],
           "citeable": true,
@@ -242074,6 +242072,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T02:15:08.724069+00:00",
+        "id": "1605120",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1605120?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1605120?format=latex-eu",
@@ -242086,8 +242086,6 @@
       },
       {
         "created": "2017-01-13T00:00:00+00:00",
-        "id": "1508818",
-        "updated": "2023-03-07T02:04:08.648502+00:00",
         "metadata": {
           "authors": [
             {
@@ -242306,7 +242304,18 @@
               "recid": 1274262
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "767",
+              "pubinfo_freetext": "Physics Letters B 767 (2017) 392-397",
+              "page_end": "397",
+              "year": 2017,
+              "page_start": "392",
+              "journal_title": "Phys.Lett.B"
+            }
+          ],
           "citation_count": 41,
+          "citation_count_without_self_citations": 37,
           "documents": [
             {
               "filename": "scoap3-fulltext.pdf",
@@ -242316,7 +242325,6 @@
               "url": "https://inspirehep.net/files/91c80b868b477a473594b945612cec04"
             }
           ],
-          "citation_count_without_self_citations": 37,
           "report_numbers": [
             {
               "value": "IPMU17-0008"
@@ -242326,16 +242334,6 @@
             },
             {
               "value": "UT-17-01"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "767",
-              "pubinfo_freetext": "Physics Letters B 767 (2017) 392-397",
-              "page_end": "397",
-              "year": 2017,
-              "page_start": "392",
-              "journal_title": "Phys.Lett.B"
             }
           ],
           "citeable": true,
@@ -245139,6 +245137,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T02:04:08.648502+00:00",
+        "id": "1508818",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1508818?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1508818?format=latex-eu",
@@ -245151,8 +245151,6 @@
       },
       {
         "created": "2017-01-11T00:00:00+00:00",
-        "id": "1508458",
-        "updated": "2026-04-07T03:57:21.151866+00:00",
         "metadata": {
           "authors": [
             {
@@ -245341,13 +245339,6 @@
               "recid": 982834
             }
           ],
-          "citation_count": 284,
-          "citation_count_without_self_citations": 254,
-          "report_numbers": [
-            {
-              "value": "IPMU17-0009"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "96",
@@ -245355,6 +245346,13 @@
               "year": 2017,
               "journal_issue": "4",
               "journal_title": "Phys.Rev.D"
+            }
+          ],
+          "citation_count": 284,
+          "citation_count_without_self_citations": 254,
+          "report_numbers": [
+            {
+              "value": "IPMU17-0009"
             }
           ],
           "citeable": true,
@@ -248141,6 +248139,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-04-07T03:57:21.151866+00:00",
+        "id": "1508458",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1508458?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1508458?format=latex-eu",
@@ -248153,8 +248153,6 @@
       },
       {
         "created": "2016-12-23T00:00:00+00:00",
-        "id": "1505565",
-        "updated": "2023-10-03T09:34:34.206717+00:00",
         "metadata": {
           "authors": [
             {
@@ -248305,23 +248303,6 @@
               "recid": 982946
             }
           ],
-          "citation_count": 93,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "ef5ede74b2b18ebe5d35334d809bbaec",
-              "url": "https://inspirehep.net/files/ef5ede74b2b18ebe5d35334d809bbaec"
-            }
-          ],
-          "citation_count_without_self_citations": 86,
-          "report_numbers": [
-            {
-              "source": "arXiv",
-              "value": "IPMU16-0197"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "03",
@@ -248334,6 +248315,23 @@
               },
               "page_start": "122",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 93,
+          "citation_count_without_self_citations": 86,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "ef5ede74b2b18ebe5d35334d809bbaec",
+              "url": "https://inspirehep.net/files/ef5ede74b2b18ebe5d35334d809bbaec"
+            }
+          ],
+          "report_numbers": [
+            {
+              "source": "arXiv",
+              "value": "IPMU16-0197"
             }
           ],
           "citeable": true,
@@ -251357,6 +251355,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T09:34:34.206717+00:00",
+        "id": "1505565",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1505565?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1505565?format=latex-eu",
@@ -251369,8 +251369,6 @@
       },
       {
         "created": "2016-11-21T00:00:00+00:00",
-        "id": "1499030",
-        "updated": "2026-04-07T03:57:22.266718+00:00",
         "metadata": {
           "authors": [
             {
@@ -251613,13 +251611,6 @@
               "recid": 982834
             }
           ],
-          "citation_count": 279,
-          "citation_count_without_self_citations": 239,
-          "report_numbers": [
-            {
-              "value": "IPMU16-0172"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "95",
@@ -251627,6 +251618,13 @@
               "year": 2017,
               "journal_issue": "12",
               "journal_title": "Phys.Rev.D"
+            }
+          ],
+          "citation_count": 279,
+          "citation_count_without_self_citations": 239,
+          "report_numbers": [
+            {
+              "value": "IPMU16-0172"
             }
           ],
           "citeable": true,
@@ -255797,6 +255795,8 @@
           ],
           "curated": true
         },
+        "updated": "2026-04-07T03:57:22.266718+00:00",
+        "id": "1499030",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1499030?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1499030?format=latex-eu",
@@ -255809,8 +255809,6 @@
       },
       {
         "created": "2016-09-20T00:00:00+00:00",
-        "id": "1487235",
-        "updated": "2023-09-10T03:33:26.343547+00:00",
         "metadata": {
           "authors": [
             {
@@ -256003,8 +256001,6 @@
               "recid": 1060297
             }
           ],
-          "citation_count": 187,
-          "citation_count_without_self_citations": 163,
           "publication_info": [
             {
               "journal_volume": "02",
@@ -256017,6 +256013,8 @@
               "journal_title": "JCAP"
             }
           ],
+          "citation_count": 187,
+          "citation_count_without_self_citations": 163,
           "citeable": true,
           "$schema": "https://inspirehep.net/schemas/records/hep.json",
           "keywords": [
@@ -258305,6 +258303,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-09-10T03:33:26.343547+00:00",
+        "id": "1487235",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1487235?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1487235?format=latex-eu",
@@ -258317,8 +258317,6 @@
       },
       {
         "created": "2016-09-16T00:00:00+00:00",
-        "id": "1486649",
-        "updated": "2023-10-03T09:18:17.552395+00:00",
         "metadata": {
           "authors": [
             {
@@ -258498,28 +258496,6 @@
               "recid": 1198420
             }
           ],
-          "citation_count": 31,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "dc564e8587dfb12d5d65f4e3dbaf3a72",
-              "url": "https://inspirehep.net/files/dc564e8587dfb12d5d65f4e3dbaf3a72"
-            }
-          ],
-          "citation_count_without_self_citations": 22,
-          "report_numbers": [
-            {
-              "value": "UT-16-27"
-            },
-            {
-              "value": "IPMU16-0137"
-            },
-            {
-              "value": "KIAS-P16069"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "11",
@@ -258530,6 +258506,28 @@
               },
               "page_start": "184",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 31,
+          "citation_count_without_self_citations": 22,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "dc564e8587dfb12d5d65f4e3dbaf3a72",
+              "url": "https://inspirehep.net/files/dc564e8587dfb12d5d65f4e3dbaf3a72"
+            }
+          ],
+          "report_numbers": [
+            {
+              "value": "UT-16-27"
+            },
+            {
+              "value": "IPMU16-0137"
+            },
+            {
+              "value": "KIAS-P16069"
             }
           ],
           "citeable": true,
@@ -261845,6 +261843,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T09:18:17.552395+00:00",
+        "id": "1486649",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1486649?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1486649?format=latex-eu",
@@ -261857,8 +261857,6 @@
       },
       {
         "created": "2016-05-25T00:00:00+00:00",
-        "id": "1465487",
-        "updated": "2023-10-03T08:32:14.447344+00:00",
         "metadata": {
           "authors": [
             {
@@ -261970,7 +261968,17 @@
               "recid": 1060297
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "761",
+              "page_end": "423",
+              "year": 2016,
+              "page_start": "419",
+              "journal_title": "Phys.Lett.B"
+            }
+          ],
           "citation_count": 22,
+          "citation_count_without_self_citations": 21,
           "documents": [
             {
               "filename": "scoap3-fulltext.pdf",
@@ -261980,22 +261988,12 @@
               "url": "https://inspirehep.net/files/3251b3acaaccdc82eda5952f83bb8d98"
             }
           ],
-          "citation_count_without_self_citations": 21,
           "report_numbers": [
             {
               "value": "UT-16-22"
             },
             {
               "value": "IPMU-16-0075"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "761",
-              "page_end": "423",
-              "year": 2016,
-              "page_start": "419",
-              "journal_title": "Phys.Lett.B"
             }
           ],
           "citeable": true,
@@ -270024,6 +270022,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T08:32:14.447344+00:00",
+        "id": "1465487",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1465487?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1465487?format=latex-eu",
@@ -270036,8 +270036,6 @@
       },
       {
         "created": "2016-05-18T00:00:00+00:00",
-        "id": "1459234",
-        "updated": "2023-10-03T08:25:41.090815+00:00",
         "metadata": {
           "authors": [
             {
@@ -270145,13 +270143,6 @@
               "recid": 982834
             }
           ],
-          "citation_count": 23,
-          "citation_count_without_self_citations": 18,
-          "report_numbers": [
-            {
-              "value": "IPMU-16-0072"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "94",
@@ -270159,6 +270150,13 @@
               "year": 2016,
               "journal_issue": "6",
               "journal_title": "Phys.Rev.D"
+            }
+          ],
+          "citation_count": 23,
+          "citation_count_without_self_citations": 18,
+          "report_numbers": [
+            {
+              "value": "IPMU-16-0072"
             }
           ],
           "citeable": true,
@@ -274387,6 +274385,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T08:25:41.090815+00:00",
+        "id": "1459234",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1459234?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1459234?format=latex-eu",
@@ -274399,8 +274399,6 @@
       },
       {
         "created": "2016-05-02T00:00:00+00:00",
-        "id": "1454064",
-        "updated": "2023-09-10T03:35:27.740988+00:00",
         "metadata": {
           "authors": [
             {
@@ -274546,6 +274544,15 @@
               "recid": 1060297
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "94",
+              "artid": "063517",
+              "year": 2016,
+              "journal_issue": "6",
+              "journal_title": "Phys.Rev.D"
+            }
+          ],
           "citation_count": 182,
           "citation_count_without_self_citations": 158,
           "report_numbers": [
@@ -274557,15 +274564,6 @@
             },
             {
               "value": "IPMU-16-0062"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "94",
-              "artid": "063517",
-              "year": 2016,
-              "journal_issue": "6",
-              "journal_title": "Phys.Rev.D"
             }
           ],
           "citeable": true,
@@ -276465,6 +276463,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-09-10T03:35:27.740988+00:00",
+        "id": "1454064",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1454064?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1454064?format=latex-eu",
@@ -276477,8 +276477,6 @@
       },
       {
         "created": "2016-03-25T00:00:00+00:00",
-        "id": "1434316",
-        "updated": "2023-03-09T18:49:59.357966+00:00",
         "metadata": {
           "authors": [
             {
@@ -276641,25 +276639,6 @@
               "recid": 1074536
             }
           ],
-          "citation_count": 90,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "4b89b8dbe0a44a4ee8d317afd3485dab",
-              "url": "https://inspirehep.net/files/4b89b8dbe0a44a4ee8d317afd3485dab"
-            }
-          ],
-          "citation_count_without_self_citations": 80,
-          "report_numbers": [
-            {
-              "value": "IPMU16-0039"
-            },
-            {
-              "value": "LAPTH-013-16"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "11",
@@ -276670,6 +276649,25 @@
               },
               "page_start": "070",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 90,
+          "citation_count_without_self_citations": 80,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "4b89b8dbe0a44a4ee8d317afd3485dab",
+              "url": "https://inspirehep.net/files/4b89b8dbe0a44a4ee8d317afd3485dab"
+            }
+          ],
+          "report_numbers": [
+            {
+              "value": "IPMU16-0039"
+            },
+            {
+              "value": "LAPTH-013-16"
             }
           ],
           "citeable": true,
@@ -289834,6 +289832,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-09T18:49:59.357966+00:00",
+        "id": "1434316",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1434316?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1434316?format=latex-eu",
@@ -289846,8 +289846,6 @@
       },
       {
         "created": "2016-02-02T00:00:00+00:00",
-        "id": "1418784",
-        "updated": "2023-03-07T01:28:32.137605+00:00",
         "metadata": {
           "authors": [
             {
@@ -289957,25 +289955,6 @@
               "recid": 1060297
             }
           ],
-          "citation_count": 83,
-          "documents": [
-            {
-              "filename": "scoap3-fulltext.pdf",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "172b62a82f7a8179a0102c366425f503",
-              "url": "https://inspirehep.net/files/172b62a82f7a8179a0102c366425f503"
-            }
-          ],
-          "citation_count_without_self_citations": 67,
-          "report_numbers": [
-            {
-              "value": "UT-16-04"
-            },
-            {
-              "value": "IPMU-16-0012"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "10",
@@ -289986,6 +289965,25 @@
               },
               "page_start": "043",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 83,
+          "citation_count_without_self_citations": 67,
+          "documents": [
+            {
+              "filename": "scoap3-fulltext.pdf",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "172b62a82f7a8179a0102c366425f503",
+              "url": "https://inspirehep.net/files/172b62a82f7a8179a0102c366425f503"
+            }
+          ],
+          "report_numbers": [
+            {
+              "value": "UT-16-04"
+            },
+            {
+              "value": "IPMU-16-0012"
             }
           ],
           "citeable": true,
@@ -293026,6 +293024,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T01:28:32.137605+00:00",
+        "id": "1418784",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1418784?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1418784?format=latex-eu",
@@ -293038,8 +293038,6 @@
       },
       {
         "created": "2015-06-26T00:00:00+00:00",
-        "id": "1377913",
-        "updated": "2023-03-07T03:38:16.602213+00:00",
         "metadata": {
           "authors": [
             {
@@ -293116,7 +293114,21 @@
               "recid": 982946
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "02",
+              "pubinfo_freetext": "JCAP02(2016)003",
+              "artid": "003",
+              "year": 2016,
+              "journal_record": {
+                "$ref": "https://inspirehep.net/api/journals/1212538"
+              },
+              "page_start": "003",
+              "journal_title": "JCAP"
+            }
+          ],
           "citation_count": 121,
+          "citation_count_without_self_citations": 106,
           "documents": [
             {
               "filename": "10.1088_1475-7516_2016_02_003.pdf",
@@ -293135,23 +293147,9 @@
               "url": "https://inspirehep.net/files/cf541e1877e9bc81efbd31f5595c4649"
             }
           ],
-          "citation_count_without_self_citations": 106,
           "report_numbers": [
             {
               "value": "IPMU-15-0096"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "02",
-              "pubinfo_freetext": "JCAP02(2016)003",
-              "artid": "003",
-              "year": 2016,
-              "journal_record": {
-                "$ref": "https://inspirehep.net/api/journals/1212538"
-              },
-              "page_start": "003",
-              "journal_title": "JCAP"
             }
           ],
           "citeable": true,
@@ -295662,6 +295660,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T03:38:16.602213+00:00",
+        "id": "1377913",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1377913?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1377913?format=latex-eu",
@@ -295674,8 +295674,6 @@
       },
       {
         "created": "2015-05-19T00:00:00+00:00",
-        "id": "1370672",
-        "updated": "2023-10-03T08:45:48.378188+00:00",
         "metadata": {
           "authors": [
             {
@@ -295815,16 +295813,6 @@
               "recid": 1060297
             }
           ],
-          "citation_count": 6,
-          "citation_count_without_self_citations": 1,
-          "report_numbers": [
-            {
-              "value": "UT-15-19"
-            },
-            {
-              "value": "IPMU-15-0071"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "10",
@@ -295835,6 +295823,16 @@
               },
               "page_start": "049",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 6,
+          "citation_count_without_self_citations": 1,
+          "report_numbers": [
+            {
+              "value": "UT-15-19"
+            },
+            {
+              "value": "IPMU-15-0071"
             }
           ],
           "citeable": true,
@@ -302569,6 +302567,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T08:45:48.378188+00:00",
+        "id": "1370672",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1370672?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1370672?format=latex-eu",
@@ -302581,8 +302581,6 @@
       },
       {
         "created": "2015-04-28T00:00:00+00:00",
-        "id": "1364858",
-        "updated": "2023-10-03T09:13:33.845308+00:00",
         "metadata": {
           "authors": [
             {
@@ -302722,16 +302720,6 @@
               "recid": 1060297
             }
           ],
-          "citation_count": 44,
-          "citation_count_without_self_citations": 37,
-          "report_numbers": [
-            {
-              "value": "UT-15-15"
-            },
-            {
-              "value": "IPMU-15-0056"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "10",
@@ -302742,6 +302730,16 @@
               },
               "page_start": "020",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 44,
+          "citation_count_without_self_citations": 37,
+          "report_numbers": [
+            {
+              "value": "UT-15-15"
+            },
+            {
+              "value": "IPMU-15-0056"
             }
           ],
           "citeable": true,
@@ -309796,6 +309794,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T09:13:33.845308+00:00",
+        "id": "1364858",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1364858?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1364858?format=latex-eu",
@@ -309808,8 +309808,6 @@
       },
       {
         "created": "2016-09-12T00:00:00+00:00",
-        "id": "1486102",
-        "updated": "2026-06-15T10:49:00.767847+00:00",
         "metadata": {
           "authors": [
             {
@@ -309848,7 +309846,13 @@
               "recid": 1309535
             }
           ],
+          "publication_info": [
+            {
+              "year": 2015
+            }
+          ],
           "citation_count": 0,
+          "citation_count_without_self_citations": 0,
           "documents": [
             {
               "filename": "document",
@@ -309856,12 +309860,6 @@
               "source": "Tokyo U.",
               "key": "557db7a1da39629de67e30be4fa7a1c5",
               "url": "https://inspirehep.net/files/557db7a1da39629de67e30be4fa7a1c5"
-            }
-          ],
-          "citation_count_without_self_citations": 0,
-          "publication_info": [
-            {
-              "year": 2015
             }
           ],
           "$schema": "https://inspirehep.net/schemas/records/hep.json",
@@ -315853,6 +315851,8 @@
           },
           "curated": true
         },
+        "updated": "2026-06-15T10:49:00.767847+00:00",
+        "id": "1486102",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1486102?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1486102?format=latex-eu",
@@ -315865,8 +315865,6 @@
       },
       {
         "created": "2015-02-10T00:00:00+00:00",
-        "id": "1343475",
-        "updated": "2023-10-03T09:21:51.896681+00:00",
         "metadata": {
           "authors": [
             {
@@ -316007,22 +316005,6 @@
               "recid": 1060297
             }
           ],
-          "citation_count": 153,
-          "documents": [
-            {
-              "filename": "scoap3-fulltext.pdf",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "b0b3407e36032ee55be5a232a8c98220",
-              "url": "https://inspirehep.net/files/b0b3407e36032ee55be5a232a8c98220"
-            }
-          ],
-          "citation_count_without_self_citations": 121,
-          "report_numbers": [
-            {
-              "value": "UT-15-03"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "05",
@@ -316033,6 +316015,22 @@
               },
               "page_start": "038",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 153,
+          "citation_count_without_self_citations": 121,
+          "documents": [
+            {
+              "filename": "scoap3-fulltext.pdf",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "b0b3407e36032ee55be5a232a8c98220",
+              "url": "https://inspirehep.net/files/b0b3407e36032ee55be5a232a8c98220"
+            }
+          ],
+          "report_numbers": [
+            {
+              "value": "UT-15-03"
             }
           ],
           "citeable": true,
@@ -316820,6 +316818,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T09:21:51.896681+00:00",
+        "id": "1343475",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1343475?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1343475?format=latex-eu",
@@ -316832,8 +316832,6 @@
       },
       {
         "created": "2014-07-29T00:00:00+00:00",
-        "id": "1308488",
-        "updated": "2023-10-03T09:08:56.334841+00:00",
         "metadata": {
           "authors": [
             {
@@ -316996,22 +316994,6 @@
               "recid": 1257925
             }
           ],
-          "citation_count": 31,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "78e86106af7cbd41c50f3e56c616fa2b",
-              "url": "https://inspirehep.net/files/78e86106af7cbd41c50f3e56c616fa2b"
-            }
-          ],
-          "citation_count_without_self_citations": 22,
-          "report_numbers": [
-            {
-              "value": "UT-14-31"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "11",
@@ -317022,6 +317004,22 @@
               },
               "page_start": "151",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 31,
+          "citation_count_without_self_citations": 22,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "78e86106af7cbd41c50f3e56c616fa2b",
+              "url": "https://inspirehep.net/files/78e86106af7cbd41c50f3e56c616fa2b"
+            }
+          ],
+          "report_numbers": [
+            {
+              "value": "UT-14-31"
             }
           ],
           "citeable": true,
@@ -319958,6 +319956,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T09:08:56.334841+00:00",
+        "id": "1308488",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1308488?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1308488?format=latex-eu",
@@ -319970,8 +319970,6 @@
       },
       {
         "created": "2014-05-14T00:00:00+00:00",
-        "id": "1295880",
-        "updated": "2023-12-13T11:08:57.546052+00:00",
         "metadata": {
           "authors": [
             {
@@ -320029,22 +320027,6 @@
               "recid": 1257925
             }
           ],
-          "citation_count": 23,
-          "documents": [
-            {
-              "filename": "scoap3-fulltext.pdf",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "9b437849baf0859d92336cb3497f7f14",
-              "url": "https://inspirehep.net/files/9b437849baf0859d92336cb3497f7f14"
-            }
-          ],
-          "citation_count_without_self_citations": 20,
-          "report_numbers": [
-            {
-              "value": "UT-14-22"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "08",
@@ -320055,6 +320037,22 @@
               },
               "page_start": "051",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 23,
+          "citation_count_without_self_citations": 20,
+          "documents": [
+            {
+              "filename": "scoap3-fulltext.pdf",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "9b437849baf0859d92336cb3497f7f14",
+              "url": "https://inspirehep.net/files/9b437849baf0859d92336cb3497f7f14"
+            }
+          ],
+          "report_numbers": [
+            {
+              "value": "UT-14-22"
             }
           ],
           "citeable": true,
@@ -321679,6 +321677,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-12-13T11:08:57.546052+00:00",
+        "id": "1295880",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1295880?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1295880?format=latex-eu",
@@ -321691,8 +321691,6 @@
       },
       {
         "created": "2014-04-14T00:00:00+00:00",
-        "id": "1290113",
-        "updated": "2023-03-07T00:08:40.930034+00:00",
         "metadata": {
           "authors": [
             {
@@ -321847,6 +321845,16 @@
               "recid": 982946
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "90",
+              "pubinfo_freetext": "Phys. Rev. D 90, 043510 (2014)",
+              "artid": "043510",
+              "year": 2014,
+              "journal_issue": "4",
+              "journal_title": "Phys.Rev.D"
+            }
+          ],
           "citation_count": 40,
           "citation_count_without_self_citations": 26,
           "report_numbers": [
@@ -321858,16 +321866,6 @@
             },
             {
               "value": "UT-14-17"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "90",
-              "pubinfo_freetext": "Phys. Rev. D 90, 043510 (2014)",
-              "artid": "043510",
-              "year": 2014,
-              "journal_issue": "4",
-              "journal_title": "Phys.Rev.D"
             }
           ],
           "citeable": true,
@@ -325279,6 +325277,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T00:08:40.930034+00:00",
+        "id": "1290113",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1290113?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1290113?format=latex-eu",
@@ -325291,8 +325291,6 @@
       },
       {
         "created": "2014-04-08T00:00:00+00:00",
-        "id": "1288856",
-        "updated": "2023-12-13T11:08:02.955048+00:00",
         "metadata": {
           "authors": [
             {
@@ -325356,22 +325354,6 @@
               "recid": 1060297
             }
           ],
-          "citation_count": 26,
-          "documents": [
-            {
-              "filename": "scoap3-fulltext.pdf",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "bb08a042ce7c92d018184ddf1694c653",
-              "url": "https://inspirehep.net/files/bb08a042ce7c92d018184ddf1694c653"
-            }
-          ],
-          "citation_count_without_self_citations": 23,
-          "report_numbers": [
-            {
-              "value": "UT-14-15"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "08",
@@ -325382,6 +325364,22 @@
               },
               "page_start": "062",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 26,
+          "citation_count_without_self_citations": 23,
+          "documents": [
+            {
+              "filename": "scoap3-fulltext.pdf",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "bb08a042ce7c92d018184ddf1694c653",
+              "url": "https://inspirehep.net/files/bb08a042ce7c92d018184ddf1694c653"
+            }
+          ],
+          "report_numbers": [
+            {
+              "value": "UT-14-15"
             }
           ],
           "citeable": true,
@@ -326820,6 +326818,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-12-13T11:08:02.955048+00:00",
+        "id": "1288856",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1288856?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1288856?format=latex-eu",
@@ -326832,8 +326832,6 @@
       },
       {
         "created": "2014-02-13T00:00:00+00:00",
-        "id": "1281042",
-        "updated": "2023-03-07T02:53:47.689313+00:00",
         "metadata": {
           "authors": [
             {
@@ -327000,6 +326998,15 @@
               "recid": 982946
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "89",
+              "artid": "083532",
+              "year": 2014,
+              "journal_issue": "8",
+              "journal_title": "Phys.Rev.D"
+            }
+          ],
           "citation_count": 147,
           "citation_count_without_self_citations": 121,
           "report_numbers": [
@@ -327011,15 +327018,6 @@
             },
             {
               "value": "UT-14-04"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "89",
-              "artid": "083532",
-              "year": 2014,
-              "journal_issue": "8",
-              "journal_title": "Phys.Rev.D"
             }
           ],
           "citeable": true,
@@ -335721,6 +335719,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T02:53:47.689313+00:00",
+        "id": "1281042",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1281042?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1281042?format=latex-eu",
@@ -335733,8 +335733,6 @@
       },
       {
         "created": "2014-02-11T00:00:00+00:00",
-        "id": "1280678",
-        "updated": "2023-12-13T11:06:51.256069+00:00",
         "metadata": {
           "authors": [
             {
@@ -335825,13 +335823,6 @@
               "recid": 1257925
             }
           ],
-          "citation_count": 10,
-          "citation_count_without_self_citations": 7,
-          "report_numbers": [
-            {
-              "value": "UT-14-03"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "89",
@@ -335839,6 +335830,13 @@
               "year": 2014,
               "journal_issue": "12",
               "journal_title": "Phys.Rev.D"
+            }
+          ],
+          "citation_count": 10,
+          "citation_count_without_self_citations": 7,
+          "report_numbers": [
+            {
+              "value": "UT-14-03"
             }
           ],
           "citeable": true,
@@ -337320,6 +337318,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-12-13T11:06:51.256069+00:00",
+        "id": "1280678",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1280678?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1280678?format=latex-eu",
@@ -337332,8 +337332,6 @@
       },
       {
         "created": "2014-01-24T00:00:00+00:00",
-        "id": "1278548",
-        "updated": "2023-10-03T08:11:31.474765+00:00",
         "metadata": {
           "authors": [
             {
@@ -337424,22 +337422,6 @@
               "recid": 1257925
             }
           ],
-          "citation_count": 17,
-          "documents": [
-            {
-              "filename": "scoap3-fulltext.pdf",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "813d1e29364fe1b529048ac2cd14efd8",
-              "url": "https://inspirehep.net/files/813d1e29364fe1b529048ac2cd14efd8"
-            }
-          ],
-          "citation_count_without_self_citations": 12,
-          "report_numbers": [
-            {
-              "value": "UT-14-02"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "06",
@@ -337450,6 +337432,22 @@
               },
               "page_start": "013",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 17,
+          "citation_count_without_self_citations": 12,
+          "documents": [
+            {
+              "filename": "scoap3-fulltext.pdf",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "813d1e29364fe1b529048ac2cd14efd8",
+              "url": "https://inspirehep.net/files/813d1e29364fe1b529048ac2cd14efd8"
+            }
+          ],
+          "report_numbers": [
+            {
+              "value": "UT-14-02"
             }
           ],
           "citeable": true,
@@ -339071,6 +339069,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T08:11:31.474765+00:00",
+        "id": "1278548",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1278548?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1278548?format=latex-eu",
@@ -339083,8 +339083,6 @@
       },
       {
         "created": "2013-12-12T00:00:00+00:00",
-        "id": "1268769",
-        "updated": "2023-12-13T11:05:39.980568+00:00",
         "metadata": {
           "authors": [
             {
@@ -339172,25 +339170,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 166,
-          "documents": [
-            {
-              "filename": "scoap",
-              "description": "Article from SCOAP3",
-              "source": "SCOAP3",
-              "key": "5cb2970ca0ccd24a9f12430f464e722a",
-              "url": "https://inspirehep.net/files/5cb2970ca0ccd24a9f12430f464e722a"
-            }
-          ],
-          "citation_count_without_self_citations": 130,
-          "report_numbers": [
-            {
-              "value": "IPMU-13-0233"
-            },
-            {
-              "value": "UT-13-43"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "05",
@@ -339201,6 +339180,25 @@
               },
               "page_start": "006",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 166,
+          "citation_count_without_self_citations": 130,
+          "documents": [
+            {
+              "filename": "scoap",
+              "description": "Article from SCOAP3",
+              "source": "SCOAP3",
+              "key": "5cb2970ca0ccd24a9f12430f464e722a",
+              "url": "https://inspirehep.net/files/5cb2970ca0ccd24a9f12430f464e722a"
+            }
+          ],
+          "report_numbers": [
+            {
+              "value": "IPMU-13-0233"
+            },
+            {
+              "value": "UT-13-43"
             }
           ],
           "citeable": true,
@@ -341015,6 +341013,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-12-13T11:05:39.980568+00:00",
+        "id": "1268769",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1268769?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1268769?format=latex-eu",
@@ -341027,8 +341027,6 @@
       },
       {
         "created": "2013-09-27T00:00:00+00:00",
-        "id": "1255597",
-        "updated": "2023-09-10T03:33:42.518323+00:00",
         "metadata": {
           "authors": [
             {
@@ -341119,13 +341117,6 @@
               "recid": 1060297
             }
           ],
-          "citation_count": 31,
-          "citation_count_without_self_citations": 24,
-          "report_numbers": [
-            {
-              "value": "UT-13-36"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "01",
@@ -341136,6 +341127,13 @@
               },
               "page_start": "031",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 31,
+          "citation_count_without_self_citations": 24,
+          "report_numbers": [
+            {
+              "value": "UT-13-36"
             }
           ],
           "citeable": true,
@@ -348106,6 +348104,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-09-10T03:33:42.518323+00:00",
+        "id": "1255597",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1255597?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1255597?format=latex-eu",
@@ -348118,8 +348118,6 @@
       },
       {
         "created": "2013-08-21T00:00:00+00:00",
-        "id": "1249869",
-        "updated": "2023-10-03T08:21:59.673106+00:00",
         "metadata": {
           "authors": [
             {
@@ -348274,13 +348272,6 @@
               "recid": 1257925
             }
           ],
-          "citation_count": 55,
-          "citation_count_without_self_citations": 43,
-          "report_numbers": [
-            {
-              "value": "UT-13-30"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "12",
@@ -348291,6 +348282,13 @@
               },
               "page_start": "053",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 55,
+          "citation_count_without_self_citations": 43,
+          "report_numbers": [
+            {
+              "value": "UT-13-30"
             }
           ],
           "citeable": true,
@@ -350259,6 +350257,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T08:21:59.673106+00:00",
+        "id": "1249869",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1249869?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1249869?format=latex-eu",
@@ -350271,8 +350271,6 @@
       },
       {
         "created": "2013-04-25T00:00:00+00:00",
-        "id": "1229767",
-        "updated": "2023-10-03T07:58:33.325112+00:00",
         "metadata": {
           "authors": [
             {
@@ -350419,13 +350417,6 @@
               "recid": 1257925
             }
           ],
-          "citation_count": 36,
-          "citation_count_without_self_citations": 22,
-          "report_numbers": [
-            {
-              "value": "UT-13-16"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "06",
@@ -350436,6 +350427,13 @@
               },
               "page_start": "040",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 36,
+          "citation_count_without_self_citations": 22,
+          "report_numbers": [
+            {
+              "value": "UT-13-16"
             }
           ],
           "citeable": true,
@@ -358513,6 +358511,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T07:58:33.325112+00:00",
+        "id": "1229767",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1229767?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1229767?format=latex-eu",
@@ -358525,8 +358525,6 @@
       },
       {
         "created": "2013-01-31T00:00:00+00:00",
-        "id": "1217088",
-        "updated": "2023-03-06T19:54:03.249295+00:00",
         "metadata": {
           "authors": [
             {
@@ -358745,6 +358743,15 @@
               "recid": 1060297
             }
           ],
+          "publication_info": [
+            {
+              "journal_volume": "721",
+              "page_end": "117",
+              "year": 2013,
+              "page_start": "111",
+              "journal_title": "Phys.Lett.B"
+            }
+          ],
           "citation_count": 27,
           "citation_count_without_self_citations": 23,
           "report_numbers": [
@@ -358753,15 +358760,6 @@
             },
             {
               "value": "IPMU-13-0024"
-            }
-          ],
-          "publication_info": [
-            {
-              "journal_volume": "721",
-              "page_end": "117",
-              "year": 2013,
-              "page_start": "111",
-              "journal_title": "Phys.Lett.B"
             }
           ],
           "citeable": true,
@@ -360687,6 +360685,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-06T19:54:03.249295+00:00",
+        "id": "1217088",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1217088?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1217088?format=latex-eu",
@@ -360699,8 +360699,6 @@
       },
       {
         "created": "2012-12-20T00:00:00+00:00",
-        "id": "1208241",
-        "updated": "2023-12-13T10:56:48.849534+00:00",
         "metadata": {
           "authors": [
             {
@@ -360764,13 +360762,6 @@
               "recid": 1060297
             }
           ],
-          "citation_count": 96,
-          "citation_count_without_self_citations": 74,
-          "report_numbers": [
-            {
-              "value": "UT-12-45"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "03",
@@ -360781,6 +360772,13 @@
               },
               "page_start": "002",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 96,
+          "citation_count_without_self_citations": 74,
+          "report_numbers": [
+            {
+              "value": "UT-12-45"
             }
           ],
           "citeable": true,
@@ -362027,6 +362025,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-12-13T10:56:48.849534+00:00",
+        "id": "1208241",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1208241?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1208241?format=latex-eu",
@@ -362039,8 +362039,6 @@
       },
       {
         "created": "2012-08-16T00:00:00+00:00",
-        "id": "1127696",
-        "updated": "2023-10-03T08:06:14.349714+00:00",
         "metadata": {
           "authors": [
             {
@@ -362128,13 +362126,6 @@
               "recid": 1060297
             }
           ],
-          "citation_count": 146,
-          "citation_count_without_self_citations": 119,
-          "report_numbers": [
-            {
-              "value": "UT-12-28"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "01",
@@ -362145,6 +362136,13 @@
               },
               "page_start": "017",
               "journal_title": "JCAP"
+            }
+          ],
+          "citation_count": 146,
+          "citation_count_without_self_citations": 119,
+          "report_numbers": [
+            {
+              "value": "UT-12-28"
             }
           ],
           "citeable": true,
@@ -365562,6 +365560,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-10-03T08:06:14.349714+00:00",
+        "id": "1127696",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/1127696?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/1127696?format=latex-eu",
@@ -365574,8 +365574,6 @@
       },
       {
         "created": "2011-11-21T00:00:00+00:00",
-        "id": "946841",
-        "updated": "2023-03-07T05:56:36.182368+00:00",
         "metadata": {
           "authors": [
             {
@@ -365671,16 +365669,6 @@
               "recid": 1309535
             }
           ],
-          "citation_count": 24,
-          "citation_count_without_self_citations": 22,
-          "report_numbers": [
-            {
-              "value": "UT-11-39"
-            },
-            {
-              "value": "IPMU-11-0190"
-            }
-          ],
           "publication_info": [
             {
               "journal_volume": "01",
@@ -365691,6 +365679,16 @@
               },
               "page_start": "083",
               "journal_title": "JHEP"
+            }
+          ],
+          "citation_count": 24,
+          "citation_count_without_self_citations": 22,
+          "report_numbers": [
+            {
+              "value": "UT-11-39"
+            },
+            {
+              "value": "IPMU-11-0190"
             }
           ],
           "citeable": true,
@@ -366644,6 +366642,8 @@
           ],
           "curated": true
         },
+        "updated": "2023-03-07T05:56:36.182368+00:00",
+        "id": "946841",
         "links": {
           "bibtex": "https://inspirehep.net/api/literature/946841?format=bibtex",
           "latex-eu": "https://inspirehep.net/api/literature/946841?format=latex-eu",
