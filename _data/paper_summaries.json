@@ -1,7 +1,12 @@
 {
   "2611.31272": {
     "summary_en": "This paper shows that adding a total time derivative to the action does not change inflationary in-in correlators at the evaluation time. The regulated path integral fixes the operator ordering on the closed time contour, so the apparent boundary terms from its forward and backward branches cancel. Explicit examples show how contact terms missed by ordinary time ordering enter the cancellation.",
-    "source": "arXiv abstract and sections 4–5",
+    "source": "arXiv abstract",
+    "checked": false
+  },
+  "2612.07872": {
+    "summary_en": "This paper studies the stability of the electroweak vacuum during Standard Model warm inflation, where QCD-sphaleron dissipation can produce charge asymmetries that induce a Higgs condensate despite its positive thermal mass. By following the condensate and thermal tunneling at fixed charge density, it excludes part of the CMB-compatible parameter space and shows that the condensate can in turn modify inflaton dissipation.",
+    "source": "arXiv abstract",
     "checked": false
   },
   "2609.01480": {

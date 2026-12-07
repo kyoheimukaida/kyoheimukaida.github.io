@@ -57,6 +57,7 @@ title: Home
 - **[Fate of the Electroweak Vacuum in Standard Model Warm Inflation](https://arxiv.org/abs/2612.07872)**  
   Kyohei Mukaida, Tenta Tsuji, and Hidenaga Watanabe  
   *arXiv preprint (2026-12-04)*  
+  <p class="paper-summary"><strong class="summary-label">Summary:</strong> This paper studies the stability of the electroweak vacuum during Standard Model warm inflation, where QCD-sphaleron dissipation can produce charge asymmetries that induce a Higgs condensate despite its positive thermal mass. By following the condensate and thermal tunneling at fixed charge density, it excludes part of the CMB-compatible parameter space and shows that the condensate can in turn modify inflaton dissipation.</p>  
   [[arXiv](https://arxiv.org/abs/2612.07872)]
 
 - **[In-in formalism &$\mathcal{T}_{C}^{\star}$-product: no contribution from total time derivatives](https://arxiv.org/abs/2611.31272)**  
