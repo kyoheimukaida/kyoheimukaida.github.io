@@ -352,6 +352,7 @@ def fetch_kaken_records() -> tuple[list[dict[str, Any]], bool]:
         if record is not None:
             records.append(record)
 
+    print(f"KAKEN: discovered {len(project_urls)} project URL(s), parsed {len(records)} public record(s).")
     return records, True
 
 
@@ -385,10 +386,21 @@ def merge_records(
     existing: list[dict[str, Any]],
     fetch_ok: bool,
 ) -> list[dict[str, Any]]:
-    source_records = fetched if fetch_ok else existing
+    # Search results are not a complete inventory. Retain the last published
+    # KAKEN records by grant number; manual-only records must still be listed
+    # in the current manual file to remain public.
+    cached = [
+        record
+        for record in existing
+        if record.get("public") is True
+        and record.get("source") == "KAKEN"
+        and record.get("grant_number")
+    ]
     merged: dict[str, dict[str, Any]] = {}
 
-    for record in source_records:
+    for record in cached + (fetched if fetch_ok else []):
+        if record.get("public") is not True:
+            continue
         key = dedup_key(record)
         if key not in merged:
             merged[key] = record
@@ -396,9 +408,15 @@ def merge_records(
             merged[key] = merge_record(merged[key], record)
 
     for record in manual:
+        if record.get("public") is not True:
+            continue
         key = dedup_key(record)
         if key in merged:
-            merged[key] = merge_record(merged[key], record)
+            base = merged[key]
+            merged[key] = merge_record(base, record)
+            # Keep KAKEN provenance when manual data supplements a KAKEN award.
+            if base.get("source") == "KAKEN":
+                merged[key]["source"] = "KAKEN"
         else:
             merged[key] = record
 
@@ -614,8 +632,10 @@ def main() -> int:
     fetched, fetch_ok = fetch_kaken_records()
     records = merge_records(fetched, manual, existing, fetch_ok)
 
-    if not fetch_ok and existing:
-        warn("Remote fetch failed; preserved existing public grants data.")
+    if not fetch_ok:
+        warn("Remote fetch failed; using cached public KAKEN and current manual records.")
+    elif not fetched and existing:
+        warn("Remote fetch returned no public records; retained cached public KAKEN records.")
 
     write_outputs(records)
     sanity_check()
