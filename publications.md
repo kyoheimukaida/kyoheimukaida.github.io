@@ -87,10 +87,10 @@ It highlights relatively recent published papers that are not already listed abo
   *JHEP 01 053 (2023)*  
   [[arXiv:2210.06412](https://arxiv.org/abs/2210.06412)] [[DOI](https://doi.org/10.1007/JHEP01(2023)053)]
 
-- **[Formation of hot spots around small primordial black holes](https://arxiv.org/abs/2210.06238)**  
-  Minxi He, Kazunori Kohri, Kyohei Mukaida, and Masaki Yamada  
-  *JCAP 01 027 (2023)*  
-  [[arXiv:2210.06238](https://arxiv.org/abs/2210.06238)] [[DOI](https://doi.org/10.1088/1475-7516/2023/01/027)]
+- **[Cascades of high-energy SM particles in the primordial thermal plasma](https://arxiv.org/abs/2208.11708)**  
+  Kyohei Mukaida, and Masaki Yamada  
+  *JHEP 10 116 (2022)*  
+  [[arXiv:2208.11708](https://arxiv.org/abs/2208.11708)] [[DOI](https://doi.org/10.1007/JHEP10(2022)116)]
 <!-- publications-notable:end -->
 
 </div>
