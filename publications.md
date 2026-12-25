@@ -82,15 +82,15 @@ It highlights relatively recent published papers that are not already listed abo
   *JHEP 01 137 (2022)*  
   [[arXiv:2107.03945](https://arxiv.org/abs/2107.03945)] [[DOI](https://doi.org/10.1007/JHEP01(2022)137)]
 
-- **[Wash-in leptogenesis after axion inflation](https://arxiv.org/abs/2210.06412)**  
-  Valerie Domcke, Kohei Kamada, Kyohei Mukaida, Kai Schmitz, and Masaki Yamada  
-  *JHEP 01 053 (2023)*  
-  [[arXiv:2210.06412](https://arxiv.org/abs/2210.06412)] [[DOI](https://doi.org/10.1007/JHEP01(2023)053)]
-
 - **[Cascades of high-energy SM particles in the primordial thermal plasma](https://arxiv.org/abs/2208.11708)**  
   Kyohei Mukaida, and Masaki Yamada  
   *JHEP 10 116 (2022)*  
   [[arXiv:2208.11708](https://arxiv.org/abs/2208.11708)] [[DOI](https://doi.org/10.1007/JHEP10(2022)116)]
+
+- **[Wash-in leptogenesis after axion inflation](https://arxiv.org/abs/2210.06412)**  
+  Valerie Domcke, Kohei Kamada, Kyohei Mukaida, Kai Schmitz, and Masaki Yamada  
+  *JHEP 01 053 (2023)*  
+  [[arXiv:2210.06412](https://arxiv.org/abs/2210.06412)] [[DOI](https://doi.org/10.1007/JHEP01(2023)053)]
 <!-- publications-notable:end -->
 
 </div>
